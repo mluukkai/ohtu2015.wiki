@@ -1,36 +1,28 @@
 Kurssilla käsitellään ohjelmistotuotantoprojektien hallinnan, työvaiheiden ja työvälineiden perusteita. Erityinen painotus ketterissä ohjelmistotutantomenetelmissä.
 
-Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtävät ja ns. "miniprojektin":https://github.com/mluukkai/ohtu2014/wiki/miniprojekti 
+Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtävät ja ns. "miniprojektin":https://github.com/mluukkai/ohtu2015/wiki/miniprojekti 
 
-*kurssin opetusjärjestelyt ja arvosteluperusteet on kuvattu tarkemmin "luennon 1 kalvoilta":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento1.pdf?raw=true*
+*kurssin opetusjärjestelyt ja arvosteluperusteet on kuvattu tarkemmin "luennon 1 kalvoilta":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento1.pdf?raw=true*
 
 h2. Ajankohtaista
 
-* Kurssin "arvostelu":http://www.cs.helsinki.fi/i/mluukkai/ohtu2014.pdf valmiina
-** "arvosteluperusteita ja esimerkkivastauksia":https://github.com/mluukkai/ohtu2014/wiki/Kokeen-mallivastaukset-ja-arvosteluperusteet
-* Jos teit kaikki kurssin versionhallintaan liittyvät tehtävät ja osallistuit hyväksytysti miniprojektiin, saat halutessasi **opintopisteen opintojaksolta Versionhallinta**
-** ilmoita halukkuutesi versionhallintaopintopisteeseen "täällä":http://ohtustats.herokuapp.com/versionhallinta
-** Jos sinulta jäi kurssin aikana joitain versionhallintaan liittyviä tehtäviä tekemättä, saat opintopisteen tekemällä tehtävät toukokuun loppuun mennessä
-* Kurssilla on laskaritehtäviä yhteensä 56 (+ viikon 6 bonustehtävät), joista 17 on git-tehtäviä. 
-** **Lisäopintopisteeseen vaaditaan 36 ei-git-tehtävää**
-** 50 tehtyä tehtävää tuo 10 kurssipistettä, 45 tehtävää 9 pistettä, ..., ja 5 tehtävää yhden kurssipisteen
-* kurssin irc-kanava #ohtu2014 
+* kurssin irc-kanava #ohtu2015 
 
 h2. Linkkejä
-* kalvot "1":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento1.pdf?raw=true "2":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento2.pdf?raw=true "3":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento3.pdf?raw=true "4":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento4.pdf?raw=true "5":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento5.pdf?raw=true "6":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento6.pdf?raw=true "7":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento7.pdf?raw=true "8":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento8.pdf?raw=true "9":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento9.pdf?raw=true "10":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento10.pdf?raw=true 
-* laskarit: "1":https://github.com/mluukkai/ohtu2014/blob/master/web/laskari1.md "2":https://github.com/mluukkai/ohtu2014/blob/master/web/laskari2.md "3":https://github.com/mluukkai/ohtu2014/blob/master/web/laskari3.md "4":https://github.com/mluukkai/ohtu2014/blob/master/web/laskari4.md "5":https://github.com/mluukkai/ohtu2014/blob/master/web/laskari5.md "6":https://github.com/mluukkai/ohtu2014/blob/master/web/laskari6.md
-* luentoihin liittyvä koodi: "8":https://github.com/mluukkai/ohtu2014/blob/master/web/luento8.md "9":https://github.com/mluukkai/ohtu2014/blob/master/web/luento9.md "10":https://github.com/mluukkai/ohtu2014/blob/master/web/luento10.md
+* kalvot "1":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento1.pdf?raw=true 
+
+* laskarit: "1":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari1.md 
 * tehtävien palautus "http://ohtustats.herokuapp.com/":http://ohtustats.herokuapp.com/
 * jenkins "http://ohtu.jamo.io/":http://ohtu.jamo.io/
 
 h2. Viikko 1
 
-h3. luento 1: ma 10.3. B123 klo 14-16
+h3. luento 1: ma 9.3. B123 klo 14-16
 
 * johdanto, ohjelmistoprosessin vaiheet, prosessimallit
 * tekniset asiat: versionhallinnan ja buildhallinnan alkeet
 
-* "kalvot":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento1.pdf?raw=true
+* "kalvot":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento1.pdf?raw=true
 
 * taustamateriaalia:
 ** Martin Fowler The New Methodology "http://martinfowler.com/articles/newMethodology.html":http://martinfowler.com/articles/newMethodology.html
@@ -38,12 +30,12 @@ h3. luento 1: ma 10.3. B123 klo 14-16
 ** Version control "http://jamesshore.com/Agile-Book/version_control.html":http://jamesshore.com/Agile-Book/version_control.html
 ** Ten minute build "http://jamesshore.com/Agile-Book/ten_minute_build.html":http://jamesshore.com/Agile-Book/ten_minute_build.html
 
-h3. luento 2: ti 11.3. CK112 klo 12-14
+h3. luento 2: ti 10.3. CK112 klo 12-14
 
 * ketterä/iteratiivinen ohjelmistoprosessi: scrum
 * design pattern of the day: dependency injection
 
-* "kalvot":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento2.pdf?raw=true
+* "kalvot":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento2.pdf?raw=true
 
 * taustamaterialia:
 ** "http://assets.scrumfoundation.com/downloads/1/scrumprimer121.pdf":http://assets.scrumfoundation.com/downloads/1/scrumprimer121.pdf
@@ -53,12 +45,12 @@ h3. luento 2: ti 11.3. CK112 klo 12-14
 
 h3. Laskarit 1
 
-* "tehtävät":https://github.com/mluukkai/ohtu2014/blob/master/web/laskari1.md
-* apua tehtävien tekoon to 14-16 ja pe 14-16 salissa BK107
+* "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari1.md
+* apua tehtävien tekoon xxx
 
 h2. Viikko 2
 
-h3. luento 3: ma 17.3. B123 klo **14-16.30**
+h3. luento 3: ma 16.3. B123 klo 14-16
 
 * vaatimusmäärittely
 * ketterä vaatimustenhallinta ja projektisuunnittelu, osa 1:
@@ -66,7 +58,7 @@ h3. luento 3: ma 17.3. B123 klo **14-16.30**
 ** vaatimusten dokumentointi: user storyt
 ** estimointi
 
-* "kalvot":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento3.pdf?raw=true
+* "kalvot":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento3.pdf?raw=true
 
 * taustamateriaalia
 ** Sommerville: "Integrated requirements engineering: a tutorial":http://ieeexplore.ieee.org/search/srchabstract.jsp?tp=&arnumber=1377118&openedRefinements%3D*%26filter%3DAND%28NOT%284283010803%29%29%26searchField%3DSearch+All%26queryText%3DIntegrated+requirements+engineering%3A+a+tutorial
@@ -77,7 +69,7 @@ h3. luento 3: ma 17.3. B123 klo **14-16.30**
 ** "http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/":http://xp123.com/articles/invest-in-good-stories-and-smart-tasks/
 
 
-h3. luento 4: ti 18.3. CK112 klo **12.45-14**
+h3. luento 4: ti 17.3. CK112 klo 12-14
 
 * vaatimusmäärittely
 ** hyvän backlogin tunnusmerkit
@@ -86,7 +78,7 @@ h3. luento 4: ti 18.3. CK112 klo **12.45-14**
 ** iteration suunnittelu
 ** edistymisen raportointi
 
-* "kalvot":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento4.pdf?raw=true
+* "kalvot":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento4.pdf?raw=true
 
 * taustamateriaalia
 ** "http://www.romanpichler.com/blog/product-backlog/making-the-product-backlog-deep/":http://www.romanpichler.com/blog/product-backlog/making-the-product-backlog-deep/
@@ -100,12 +92,12 @@ h3. luento 4: ti 18.3. CK112 klo **12.45-14**
 
 h3. Laskarit 2
 
-* "tehtävät":https://github.com/mluukkai/ohtu2014/blob/master/web/laskari2.md
-* apua tehtävien tekoon to 14-16 ja pe 14-16 salissa BK107
+* "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari2.md
+* apua tehtävien tekoon xx
 
 h2. Viikko 3
 
-h3. luento 5: ma 24.3. B123 klo 14-16
+h3. luento 5: ma 23.3. B123 klo 14-16
 
 * testaus, osa 1
 ** verifiointi ja validointi
@@ -114,7 +106,7 @@ h3. luento 5: ma 24.3. B123 klo 14-16
 ** testitapausten valinta
 ** testauksen kattavuuden mittaus
 
-* "kalvot":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento5.pdf?raw=true
+* "kalvot":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento5.pdf?raw=true
 
 * taustamateriaalia
 ** "http://jamesshore.com/Agile-Book/pair_programming.html":http://jamesshore.com/Agile-Book/pair_programming.html
@@ -123,14 +115,14 @@ h3. luento 5: ma 24.3. B123 klo 14-16
 ** "http://c2.com/cgi/wiki?InternalAndExternalQuality":http://c2.com/cgi/wiki?InternalAndExternalQuality
 ** "http://en.wikipedia.org/wiki/Mutation_testing":http://en.wikipedia.org/wiki/Mutation_testing
 
-h3. luento 6: ti 25.3. CK112 klo 12-14
+h3. luento 6: ti 24.3. CK112 klo 12-14
 
 * testaus, osa 2
 ** TDD
 ** User Storyjen automatisoitu hyväksymätestaus
 ** Continuous integration
 
-* "kalvot":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento6.pdf?raw=true
+* "kalvot":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento6.pdf?raw=true
 
 taustamateriaalia
 
@@ -150,16 +142,18 @@ taustamateriaalia
 
 h3. miniprojektin aloitus
 
-* "https://github.com/mluukkai/ohtu2014/wiki/miniprojekti":https://github.com/mluukkai/ohtu2014/wiki/miniprojekti
+* "https://github.com/mluukkai/ohtu2015/wiki/miniprojekti":https://github.com/mluukkai/ohtu2015/wiki/miniprojekti
 
 h3. laskarit
 
-* "tehtävät":https://github.com/mluukkai/ohtu2014/blob/master/web/laskari3.md
-* apua tehtävien tekoon to 14-16 ja pe 14-16 salissa BK107
+* "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari3.md
+* apua tehtävien tekoon xx
 
 h2. Viikko 4
 
-h3. luento 7: ma 31.3. B123 klo 14-16
+**HUOM:** pääsisiloma 2-8.4.
+
+h3. luento 7: ma 30.3. B123 klo 14-16
 
 * testaus, osa 2
 ** tutkiva testaaminen
@@ -167,7 +161,7 @@ h3. luento 7: ma 31.3. B123 klo 14-16
 * ohjelmiston arkkitehtuuri
 * arkkitehtuuri ketterissä menetelmissä
 
-* "kalvot":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento7.pdf?raw=true
+* "kalvot":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento7.pdf?raw=true
 
 taustamateriaalia
 
@@ -178,15 +172,15 @@ taustamateriaalia
 * "http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture":http://butunclebob.com/ArticleS.UncleBob.IncrementalArchitecture
 * "http://martinfowler.com/articles/designDead.html":http://martinfowler.com/articles/designDead.html
 
-h3. luento 8: ti 1.4. CK112 klo 12-14
+h3. luento 8: ti 31.3. CK112 klo 12-14
 
 * ohjelmiston suunnittelu osa 1
 ** oliosuunnittelun periaatteita
 ** suunnittelumalleja: composed method, static factory, strategy, command, template method
 
-* "kalvot":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento8.pdf?raw=true
+* "kalvot":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento8.pdf?raw=true
 
-* "kalvoihin liittyvä koodi":https://github.com/mluukkai/ohtu2014/blob/master/web/luento8.md
+* "kalvoihin liittyvä koodi":https://github.com/mluukkai/ohtu2015/blob/master/web/luento8.md
 
 taustamateriaalia
 * "http://www.ibm.com/developerworks/java/library/j-eaed4/index.html":http://www.ibm.com/developerworks/java/library/j-eaed4/index.html
@@ -201,25 +195,27 @@ taustamateriaalia
 
 h3. Laskarit 4
 
-* "tehtävät":https://github.com/mluukkai/ohtu2014/blob/master/web/laskari4.md
-* apua tehtävien tekoon to 14-16 ja pe 14-16 salissa BK107
+* "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari4.md
+* apua tehtävien tekoon xx
 
 h3. miniprojekti: sprintin 1 demo ja sprintin 2 suunnittelu
 
 h2. Viikko 5
 
+**HUOM:** pääsisiloma 2-8.4.
+
 *viikolla vain yksi luento*
 
-h3. luento 9: ma 7.4. B123 klo 14-17
+h3. luento 9: ma 13.4. B123 klo 14-17
 
 * ohjelmiston suunnittelu osa 2
 ** suunnittelumalleja: dekoraattori, komposiitti, proxy, adapteri, fasaadi, MVC, observer
 ** domain driven design
 ** DSL
 
-* "kalvot":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento9.pdf?raw=true
+* "kalvot":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento9.pdf?raw=true
 
-* "kalvoihin liittyvä koodi":https://github.com/mluukkai/ohtu2014/blob/master/web/luento9.md
+* "kalvoihin liittyvä koodi":https://github.com/mluukkai/ohtu2015/blob/master/web/luento9.md
 
 taustamateriaalia
 
@@ -237,8 +233,8 @@ taustamateriaalia
 
 h3. Laskarit 5
 
-* "tehtävät":https://github.com/mluukkai/ohtu2014/blob/master/web/laskari5.md
-* apua tehtävien tekoon to 14-16 ja pe 14-16 salissa BK107
+* "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari5.md
+* apua tehtävien tekoon xx
 
 h3. miniprojekti: sprintin 2 demo ja sprintin 3 suunnittelu
 
@@ -246,9 +242,7 @@ h2. Viikko 6
 
 *viikolla vain yksi luento*
 
-**HUOM:** pääsisiloma 17-23.4.
-
-h3. luento 10: ma 14.4. B123 klo 14-17
+h3. luento 10: ma 20.4. B123 klo 14-17
 
 * ohjelmiston suunnittelu osa 3
 ** koodinhajut
@@ -256,7 +250,7 @@ h3. luento 10: ma 14.4. B123 klo 14-17
 * käytetäänkö ketteriä menetelmiä ja toimivatko ne?
 * katsaus kokeen kannalta tärkeimpiin asioihin
 
-* "kalvot":https://github.com/mluukkai/ohtu2014/blob/master/kalvot/luento10.pdf?raw=true
+* "kalvot":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento10.pdf?raw=true
 
 taustamateriaalia
 
@@ -272,9 +266,13 @@ taustamateriaalia
 
 h3. Laskarit 6
 
-* "tehtävät":https://github.com/mluukkai/ohtu2014/blob/master/web/laskari6.md
-* apua tehtävien tekoon to 15-17 ja pe 14-16 salissa BK107
+* "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari6.md
+* apua tehtävien tekoon xx
+
+h2. Viikko 7
+
+*viikolla ei ehkä luentoa*
 
 h3. miniprojekti, loppudemot
 
-* miniprojektin kolmannen sprintin demot to 24.4. klo 12-15 B121 ja pe 25.4. klo 10-12 B222
+* miniprojektin kolmannen sprintin demot 28. ja 29.4
