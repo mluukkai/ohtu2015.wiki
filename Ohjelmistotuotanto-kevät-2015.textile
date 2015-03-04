@@ -140,10 +140,6 @@ taustamateriaalia
 * "http://jamesshore.com/Agile-Book/continuous_integration.html":http://jamesshore.com/Agile-Book/continuous_integration.html
 * "http://timothyfitz.wordpress.com/2009/02/08/continuous-deployment/":http://timothyfitz.wordpress.com/2009/02/08/continuous-deployment/
 
-h3. miniprojektin aloitus
-
-* "https://github.com/mluukkai/ohtu2015/wiki/miniprojekti":https://github.com/mluukkai/ohtu2015/wiki/miniprojekti
-
 h3. laskarit
 
 * "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari3.md
@@ -198,7 +194,9 @@ h3. Laskarit 4
 * "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari4.md
 * apua tehtävien tekoon xx
 
-h3. miniprojekti: sprintin 1 demo ja sprintin 2 suunnittelu
+h3. miniprojektin aloitus
+
+* "https://github.com/mluukkai/ohtu2015/wiki/miniprojekti":https://github.com/mluukkai/ohtu2015/wiki/miniprojekti
 
 h2. Viikko 5
 
@@ -236,7 +234,7 @@ h3. Laskarit 5
 * "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari5.md
 * apua tehtävien tekoon xx
 
-h3. miniprojekti: sprintin 2 demo ja sprintin 3 suunnittelu
+h3. miniprojekti: sprintin 1 demo ja sprintin 2 suunnittelu
 
 h2. Viikko 6
 
@@ -268,6 +266,8 @@ h3. Laskarit 6
 
 * "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari6.md
 * apua tehtävien tekoon xx
+
+h3. miniprojekti: sprintin 2 demo ja sprintin 3 suunnittelu
 
 h2. Viikko 7
 
