@@ -45,7 +45,7 @@ Konfiguroi nimesi ja emailosoitteesi paikallisen koneesi git:iin antamalla komen
 
 Kloonaa nyt githubiin tehty repositorio **paikalliselle koneelle**. Tämä tapahtuu antamalla komentoriviltä komento
 
-    git clone git@github.com:mluukkai/ohtu-viikko1.git
+    git clone git@github.com:omatunnustahan/ohtu-viikko1.git
 
 missä komennon <code>git clone</code> parametrina on repositorioosi sivulta selviävä 'clone URL' (huomaa, että formaatin on oltava SSH):
 
