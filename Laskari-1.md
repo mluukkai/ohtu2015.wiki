@@ -1,6 +1,6 @@
 ## Huom: ohjausta tehtävien tekoon to klo 14-16 ja pe klo 14-16 salissa BK107
 
-### Tehtävien palautuksen deadline su 16.3. klo 23.59
+### Tehtävien palautuksen deadline su 15.3. klo 23.59
 
 ## Miten viikon 1 tehtävät palautetaan?
 
