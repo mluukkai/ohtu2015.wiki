@@ -277,7 +277,11 @@ Konfiguroi Jenkins vielä generoimaan projektistasi jar-tiedosto
 * lisää *build goal*:iksi *install* (tämä tekee oikeastaan test-goalin tarpeettomaksi sillä install:ia ennen tehdään aina test)
 * Valitse *Post build -actions*:sta kohta  *Archive the artifacts*
   * kohtaan *files to archive tulee* generoidun jar-tiedoston polku. Selvitä se tekemällä <code>mvn install</code> paikallisesti
-  
+
+Aktivoi motivaatio Matti:
+
+* Valitse *Post build -actions*:sta kohta *Activate Matti Luukkainen*
+
 Tutki mitä kaikkea Jenkins-projektissasi nyt on
 * mikä on Workspace:n sisältö?
 
