@@ -147,7 +147,7 @@ h3. laskarit
 
 h2. Viikko 4
 
-**HUOM:** pääsisiloma 2-8.4.
+**HUOM:** pääsisiloma 2.-8.4.
 
 h3. luento 7: ma 30.3. B123 klo 14-16
 
