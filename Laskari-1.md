@@ -91,7 +91,7 @@ Jos työskennellään useammalta koneelta, on githubissa olevasta repositoriosta
 Luodaan nyt paikalliselle koneelle repositoriosta toinen klooni:
 
 * mene komentoriville ja esim. kotihakemistoosi  (tai johonkin paikkaan joka ei ole git-repositorio) 
-* anna komento git clone git@github.com:githubtunnus/repositorionNimi.git nimiKloonille
+* anna komento `git clone git@github.com:githubtunnus/repositorionNimi.git nimiKloonille`
   * githubtunnus ja repositorionNimi selviävät  GitHubista repositoriosi sivulta yllä olevan kuvan osoittamasta paikasta
   * *nimiKloonille* tulee olemaan kloonatun repositorion nimi, varmista että annat nimen jonka nimistä tiedostoa tai hakemistoa ei ole
 * mene kloonattuun repositorioon, lisää sinne jotain tiedostoja ja committaa
