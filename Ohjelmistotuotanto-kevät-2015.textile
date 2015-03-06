@@ -46,7 +46,7 @@ h3. luento 2: ti 10.3. CK112 klo 12-14
 h3. Laskarit 1
 
 * "tehtävät":Laskari-1 
-* apua tehtävien tekoon ma 18-20 ja pe 12-14 B221
+* apua tehtävien tekoon ma klo 18-20 ja pe klo 12-14 salissa B221
 
 h2. Viikko 2
 
