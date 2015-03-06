@@ -45,7 +45,7 @@ h3. luento 2: ti 10.3. CK112 klo 12-14
 
 h3. Laskarit 1
 
-* "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari1.md
+* "tehtävät":Laskari-1 
 * apua tehtävien tekoon xxx
 
 h2. Viikko 2
