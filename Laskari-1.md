@@ -74,6 +74,10 @@ Nyt paikalliselle koneellesi syntynyt hakemisto <code>ohtu-viikko1</code> joka o
   * peru muutos (git status -komento antaa vihjeen miten tämä tapahtuu)
 * tee muutos ja lisää tiedosto "staging"-alueelle
   * peru muutos (git status -komento antaa vihjeen miten tämä tapahtuu)
+* tutoriaaleissa ei valitettavasti käytetä git add -komennon hyödyllistä muotoa <code>git add -p</code> 
+ * tee muutoksia muutamiin tiedostoihin ja lisää muutokset staging-alueelle komennon git add -p avulla
+ * jos lisäät projektiin uusia tiedostoja, ei git add -p huomaa niitä, eli ne on lisättävä staging-alueelle erikseen 
+ * käytä jatkossa komentoa git add -p aina kun se suinkin on mahdollista!
 
 ## 3 Tiedostojen lisääminen GitHubiin
 
