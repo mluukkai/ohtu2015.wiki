@@ -13,7 +13,7 @@ h2. Linkkejä
 * kalvot "1":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento1.pdf?raw=true 
 
 * laskarit: "1":Laskari-1 
-* tehtävien palautus "http://ohtustats.herokuapp.com/":http://ohtustats-2015.herokuapp.com/
+* tehtävien palautus "http://ohtustats-2015.herokuapp.com/":http://ohtustats-2015.herokuapp.com/
 * jenkins "http://ohtu.jamo.io/":http://ohtu.jamo.io/
 
 h2. Viikko 1
