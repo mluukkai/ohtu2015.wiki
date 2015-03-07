@@ -40,7 +40,7 @@ h3. luento 2: ti 10.3. CK112 klo 12-14
 
 * taustamaterialia:
 ** "http://assets.scrumfoundation.com/downloads/1/scrumprimer121.pdf":http://assets.scrumfoundation.com/downloads/1/scrumprimer121.pdf
-** "http://www.scrum.org/scrumguides":http://www.scrum.org/scrumguides
+** "http://www.scrumguides.org/":http://www.scrumguides.org/
 ** "http://www.martinfowler.com/bliki/FlaccidScrum.html":http://www.martinfowler.com/bliki/FlaccidScrum.html
 ** "http://jamesshore.com/Blog/Dependency-Injection-Demystified.html":http://jamesshore.com/Blog/Dependency-Injection-Demystified.html
 
