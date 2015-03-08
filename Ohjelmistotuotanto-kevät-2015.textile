@@ -7,7 +7,7 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 h2. Ajankohtaista
 
 * kurssin irc-kanava #ohtu2015 
-* paja ma klo 18-20 ja pe klo 12-14 salissa B221
+* paja ma klo 18-20 ja pe klo 16-18 salissa B221
 
 h2. Linkkejä
 * kalvot "1":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento1.pdf?raw=true "2":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento2.pdf?raw=true 
@@ -47,7 +47,7 @@ h3. luento 2: ti 10.3. CK112 klo 12-14
 h3. Laskarit 1
 
 * "tehtävät":Laskari-1 
-* apua tehtävien tekoon ma klo 18-20 ja pe klo 12-14 salissa B221
+* apua tehtävien tekoon ma klo 18-20 ja pe klo 16-18 salissa B221
 
 h2. Viikko 2
 
@@ -94,7 +94,7 @@ h3. luento 4: ti 17.3. CK112 klo 12-14
 h3. Laskarit 2
 
 * "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari2.md
-* apua tehtävien tekoon ma klo 18-20 ja pe klo 12-14 salissa B221
+* apua tehtävien tekoon ma klo 18-20 ja pe klo 16-18 salissa B221
 
 h2. Viikko 3
 
@@ -144,7 +144,7 @@ taustamateriaalia
 h3. laskarit
 
 * "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari3.md
-* apua tehtävien tekoon ma klo 18-20 ja pe klo 12-14 salissa B221
+* apua tehtävien tekoon ma klo 18-20 ja pe klo 16-18 salissa B221
 
 h2. Viikko 4
 
@@ -193,7 +193,7 @@ taustamateriaalia
 h3. Laskarit 4
 
 * "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari4.md
-* apua tehtävien tekoon ma klo 18-20 ja pe klo 12-14 salissa B221
+* apua tehtävien tekoon ma klo 18-20 ja pe klo 16-18 salissa B221
 
 h3. miniprojektin aloitus
 
@@ -233,7 +233,7 @@ taustamateriaalia
 h3. Laskarit 5
 
 * "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari5.md
-* apua tehtävien tekoon ma klo 18-20 ja pe klo 12-14 salissa B221
+* apua tehtävien tekoon ma klo 18-20 ja pe klo 16-18 salissa B221
 
 h3. miniprojekti: sprintin 1 demo ja sprintin 2 suunnittelu
 
@@ -266,7 +266,7 @@ taustamateriaalia
 h3. Laskarit 6
 
 * "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari6.md
-* apua tehtävien tekoon ma klo 18-20 ja pe klo 12-14 salissa B221
+* apua tehtävien tekoon ma klo 18-20 ja pe klo 16-18 salissa B221
 
 h3. miniprojekti: sprintin 2 demo ja sprintin 3 suunnittelu
 
