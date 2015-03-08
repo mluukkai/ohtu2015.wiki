@@ -1,4 +1,4 @@
-## Huom: ohjausta tehtävien tekoon ma klo 18-20 ja pe klo 12-14 salissa B221
+## Huom: ohjausta tehtävien tekoon ma klo 18-20 ja pe klo 16-18 salissa B221
 
 ### Tehtävien palautuksen deadline su 15.3. klo 23.59
 
