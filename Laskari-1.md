@@ -155,7 +155,7 @@ Ohjelmakoodin editointi kannattaa tehdä IDE:llä, ja välillä myös ohjelman j
   * suorita cleanin jälkeen tree-komento, mitä clean tekee?
 * aja testit komennolla <code>mvn test</code>
   * suorita jälleen komento <code>tree</code>
-  * huomaat, että testien ajaminen luo hakemiston tree/surefire-reports, testien diagnostiikka tulee hakemistoon
+  * huomaat, että testien ajaminen luo hakemiston target/surefire-reports, testien diagnostiikka tulee hakemistoon
 * tee projektista jar-tiedosto: <code>mvn install</code>
   *  komennolla tree näet minne hakemistoon jar tulee
 * suorita jar komennolla <code>java -cp tiedostonNimi.jar ohtu.ohtuvarasto.Main</code>
