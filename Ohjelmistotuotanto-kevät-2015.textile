@@ -12,7 +12,7 @@ h2. Ajankohtaista
 h2. Linkkejä
 * kalvot "1":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento1.pdf?raw=true "2":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento2.pdf?raw=true 
 
-* laskarit: "1":Laskari-1 
+* laskarit: "1":Laskari-1 "1":Laskari-2 
 * tehtävien palautus "http://ohtustats-2015.herokuapp.com/":http://ohtustats-2015.herokuapp.com/
 * jenkins "http://ohtu.jamo.io/":http://ohtu.jamo.io/
 
