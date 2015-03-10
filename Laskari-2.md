@@ -220,7 +220,7 @@ Kauppa kauppa = new Kauppa(Varasto.getInstance(), Pankki.getInstance(), Viitegen
 ## 9. riippuvuuksien injektointi osa 4: ei enää singletoneja verkkokaupassa
 
 * singleton-suunnittelumallia pidetään osittain ongelmallisena, poistammekin edellisestä tehtävästä singletonit
-** katso esim. [http://blogs.msdn.com/b/scottdensmore/archive/2004/05/25/140827.aspx](http://blogs.msdn.com/b/scottdensmore/archive/2004/05/25/140827.aspx)
+  * katso esim. [http://blogs.msdn.com/b/scottdensmore/archive/2004/05/25/140827.aspx](http://blogs.msdn.com/b/scottdensmore/archive/2004/05/25/140827.aspx)
 * **poista** kaikista luokista <code>getInstance</code>-metodit ja staattinen <code>instance</code>-muuttuja
   * joudut muuttamaan luokilla olevat private-konstruktorit julkisiksi
 * poista rajapintojen ja dependency injektionin avulla edellisen tehtävän jäljiltä jääneet riippuvuudet, eli
