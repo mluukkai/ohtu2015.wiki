@@ -201,7 +201,7 @@ h3. miniprojektin aloitus
 
 h2. Viikko 5
 
-**HUOM:** pääsisiloma 2-8.4.
+**HUOM:** pääsisiloma 2.-8.4.
 
 *viikolla vain yksi luento*
 
