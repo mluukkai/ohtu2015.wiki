@@ -262,7 +262,7 @@ __varmista, että ennen seuraavaa vaihetta testisi menevät läpi!__
 * konfiguroi Jenkins myös näyttämään testikattavuus 
   * toimi Jenkins Guiden sivujen 34-39 ohjeiden mukaan
   * huom1: plugin on Jenkinsissä valmiiksi asennettuna
-  * huom2: build goaliksi testikattavuuden osalta pitää laittaa <code>cobertura:cobertura -Dcobertura.report.format=xml</code>
+  * huom2: Uudeksi build goaliksi testikattavuuden osalta pitää laittaa <code>cobertura:cobertura -Dcobertura.report.format=xml</code>
   * kohtaan "Cobertura xml report pattern" voit laittaa <code>OhtuVarasto/target/site/cobertura/coverage.xml</code>
   * huom3: jos määrittelet erillisen build-stepin, muista määritellä pom.xml-tiedoston sijainti!
   
@@ -273,6 +273,7 @@ Konfiguroi Jenkins näyttämään myös JavaDoc
 * kokeile javadoc:ien generointia paikallisella koneella antamalla komento <code>mvn javadoc:javadoc</code>
 * etsi tree-komennon avulla generoitujen dokumenttien sijaintipaikka ja avaa JavaDoc selaimella
 * Lisää Jenkinsin *Build Targeteihin* JavaDoc:in generointi samoin kuin edellä
+** **HUOM!** Älä poista vanhoja Build Targeteja
 * Valitse *Post build -actions*:in alta *Publish Javadoc*, laita javadoc-directoryksi *OhtuVarasto/target/site/apidocs*
 * kun suoritat seuraavan kerran jenkins-buildin, tulee koodista generoitu javadoc projektin sivulle, huonosti nimetyn linkin *Document* taakse
   
