@@ -64,7 +64,7 @@ h3. luento 3: ma 16.3. B123 klo 14-16
 * taustamateriaalia
 ** Sommerville: "Integrated requirements engineering: a tutorial":http://ieeexplore.ieee.org/search/srchabstract.jsp?tp=&arnumber=1377118&openedRefinements%3D*%26filter%3DAND%28NOT%284283010803%29%29%26searchField%3DSearch+All%26queryText%3DIntegrated+requirements+engineering%3A+a+tutorial
 *** huom: artikkeli downloadattavissa vain laitoksen verkosta. paikallinen kopio "täällä":https://www.cs.helsinki.fi/i/mluukkai/sommerville.pdf
-** http://theleanstartup.com/principles
+** "Lean startup":http://theleanstartup.com/principles
 ** Kniberg: "Scrum and XP form the trenches":http://www.infoq.com/minibooks/scrum-xp-from-the-trenches sivut 9-55
 ** Shore: Art of agile development, luvut "release planning":http://www.jamesshore.com/Agile-Book/release_planning.html ja "stories":http://www.jamesshore.com/Agile-Book/stories.html
 ** Rasmussen: The Agile Samurai, luvut 6-8
