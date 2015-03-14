@@ -1,6 +1,4 @@
-# Laskari 2
-
-## Huom: ohjausta tehtävien tekoon TODO
+## Huom: ohjausta tehtävien tekoon ma klo 18-20, ke 10-12 ja pe klo 12-14 sekä 16-18 salissa B221
 
 ### Tehtävien palautuksen deadline su 22.3. klo 23.59
 
