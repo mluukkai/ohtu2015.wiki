@@ -272,7 +272,7 @@ Konfiguroi Jenkins näyttämään myös JavaDoc
 
 * kokeile javadoc:ien generointia paikallisella koneella antamalla komento <code>mvn javadoc:javadoc</code>
 * etsi tree-komennon avulla generoitujen dokumenttien sijaintipaikka ja avaa JavaDoc selaimella
-* laita JavaDoc:in generointi Jenkinsiin build targetiksi 
+* Lisää Jenkinsin *Build Targeteihin* JavaDoc:in generointi samoin kuin edellä
 * Valitse *Post build -actions*:in alta *Publish Javadoc*, laita javadoc-directoryksi *OhtuVarasto/target/site/apidocs*
 * kun suoritat seuraavan kerran jenkins-buildin, tulee koodista generoitu javadoc projektin sivulle, huonosti nimetyn linkin *Document* taakse
   
