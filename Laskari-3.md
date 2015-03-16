@@ -52,7 +52,7 @@ eli lisää uusi __plugin__-määrittely __plugins__-määrittelyjen sisälle. J
   * ei sisäkkäisiä for:eja
   * koodi on oikein sisennettyä
   * syklomaattinen koodikompleksisuus korkeinaan 3 (selvitä mitä tarkoittaa!)
-  * ei yli 5 rivin copy-pasteja, huom: tätä tarkastusta ei tule laittaa tree-walkerin sisälle vaan "samalle tasolle" walkerin kanssa. Tätä tarkastusta ei löydy enää checkstylen dokumentaatiosta, mutta se on : 
+  * ei yli 5 rivin copy-pasteja, huom: tätä tarkastusta ei tule laittaa tree-walkerin sisälle vaan "samalle tasolle" walkerin kanssa. Tätä ei löydy enää checkstylen dokumentaatiosta, mutta se on : 
 
 ``` XML 
 <module name="StrictDuplicateCode">
