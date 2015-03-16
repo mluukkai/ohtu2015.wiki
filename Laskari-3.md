@@ -52,7 +52,14 @@ eli lisää uusi __plugin__-määrittely __plugins__-määrittelyjen sisälle. J
   * ei sisäkkäisiä for:eja
   * koodi on oikein sisennettyä
   * syklomaattinen koodikompleksisuus korkeinaan 3 (selvitä mitä tarkoittaa!)
-  * ei yli 5 rivin copy-pasteja (eli duplicated codea, löytyy kohdasta _standard checks_), huom: tätä tarkastusta ei tule laittaa tree-walkerin sisälle vaan "samalle tasolle" walkerin kanssa
+  * ei yli 5 rivin copy-pasteja, huom: tätä tarkastusta ei tule laittaa tree-walkerin sisälle vaan "samalle tasolle" walkerin kanssa. Tätä tarkastusta ei löydy enää checkstylen dokumentaatiosta, mutta se on : 
+
+``` XML 
+<module name="StrictDuplicateCode">
+    <property name="min" value="tähän suurin rivimäärä joka hyväksytään"/>
+</module>
+
+```
   * tee koodiin muutoksia, jolla testaat että rikkoutuvat ehdot huomataan
 
 ## 2. Sonar
