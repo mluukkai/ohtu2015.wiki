@@ -142,7 +142,7 @@ taustamateriaalia
 
 h3. laskarit
 
-* "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari3.md
+* "tehtävät":Laskari-3
 
 h2. Viikko 4
 
