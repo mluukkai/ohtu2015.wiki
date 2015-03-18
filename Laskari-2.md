@@ -1,4 +1,4 @@
-## Huom: ohjausta tehtävien tekoon ma klo 18-20, ke 10-12 ja pe klo 12-14 sekä 16-18 salissa B221
+## Huom: ohjausta tehtävien tekoon ma klo 18-20 (doge), ke 10-12 (Pihla UMT) ja pe klo 12-14 (Pihla UMT) sekä 16-18 (doge) salissa B221
 
 ### Tehtävien palautuksen deadline su 22.3. klo 23.59
 
