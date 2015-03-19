@@ -139,7 +139,7 @@ taustamateriaalia
 * "http://www.stevemcconnell.com/ieeesoftware/bp04.htm":http://www.stevemcconnell.com/ieeesoftware/bp04.htm
 * "http://martinfowler.com/articles/continuousIntegration.html":http://martinfowler.com/articles/continuousIntegration.html
 * "http://jamesshore.com/Agile-Book/continuous_integration.html":http://jamesshore.com/Agile-Book/continuous_integration.html
-* "http://timothyfitz.wordpress.com/2009/02/08/continuous-deployment/":http://timothyfitz.wordpress.com/2009/02/08/continuous-deployment/
+* "http://www.thoughtworks.com/insights/blog/case-continuous-delivery":http://www.thoughtworks.com/insights/blog/case-continuous-delivery
 * "http://www.satisfice.com/articles/et-article.pdf":http://www.satisfice.com/articles/et-article.pdf
 * "http://www.satisfice.com/articles/what_is_et.shtml":http://www.satisfice.com/articles/what_is_et.shtml
 
