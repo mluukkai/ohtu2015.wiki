@@ -263,7 +263,7 @@ Tehtävässä oletetaan, että sinulla on 2 repositoria GitHub:issa. Käytetää
 
 jatketaan edellistä
 
-* liitä paikalliseen repositorioosi (edellisen tehtävän A) remoteksi repositorio <git://github.com/mluukkai/ohtu2015.git> esim. nimellä ohtu
+* liitä paikalliseen repositorioosi (edellisen tehtävän A) remoteksi repositorio `git://github.com/mluukkai/ohtu2015.git` esim. nimellä ohtu
 * ei pullata ohtu-repossa olevaa tavaraa lokaaliin, vaan tehdään sille oma träkkäävä branchi:
   * anna komennot <code>git fetch ohtu</code> ja <code>git checkout -b ohtu-lokaali ohtu/master</code>
   * varmista komennolla <code>git branch</code> että branchi (nimeltä ohtu-lokaali) syntyi ja että olet branchissa
