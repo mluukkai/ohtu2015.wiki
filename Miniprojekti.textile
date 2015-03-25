@@ -6,14 +6,14 @@ h2. Johdanto
 * **kurssin läpipääsy edellyttää hyväksyttyä osallistumista miniprojektiin**
 ** miniprojektiin osallistuminen ei ole välttämätöntä jos täytät työkokemuksen perusteella tapahtuvan Ohjelmistotuotantoprojektin hyväksiluvun edellyttävät kriteerit ks. kohta "Laaja suoritus" sivulta "sivulta":http://www.cs.helsinki.fi/opiskelu/tietotekniikka-alan-ty-kokemus-opintosuorituksena 
 ** jos "hyväksiluet" miniprojektin työkokemuksella, kerro asiasta välittömästi emailitse
-* Projekti tehdään noin 3-5 hengen ryhmissä
+* Projekti tehdään noin 4-5 hengen ryhmissä
 * Projektissa ohjelmoidaan jonkin verran, pääpaino ei kuitenkaan ole ohjelmoinnissa vaan "prosessin" (tästä lisää myöhemmin) noudattamisessa
 * **jokaisen ryhmän jäsenen on tarkoitus tehdä kunkin sprintin aikana töitä noin 4 tuntia projektin eteen**
 * ryhmä tekee kussakin sprintissä sen minkä se sprinttiin varatussa ajassa pystyy tekemään, ei enempää eikä vähempää
 
 h2. Ryhmän muodostaminen
 
-* Maanantain (30.3) luennon jälkeen järjestetään ryhmäytymistilaisuus, jossa kaikista ryhmättömistä kurssilaisista kasataan ryhmiä.
+* Maanantain (30.3.) ja tiistain (31.3.)luennon jälkeen järjestetään ryhmäytymistilaisuus, jossa kaikista ryhmättömistä kurssilaisista kasataan ryhmiä. 
 * Ryhmän saa myös muodostaa etukäteen ennen maanantain luentoa. Ryhmän koko on 4-5 henkilöä.
 
 h2. Työn eteneminen
