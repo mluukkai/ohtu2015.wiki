@@ -14,7 +14,7 @@ h2. Johdanto
 h2. Ryhmän muodostaminen
 
 * Maanantain (30.3.) ja tiistain (31.3.) luentojen jälkeen järjestetään ryhmäytymistilaisuus, jossa kaikista ryhmättömistä kurssilaisista kasataan ryhmiä. 
-* Ne joilla ei ole ryhmää voivat tulla myös johonkin miniprojektin aloitustilaisuuteen
+* Ne joilla ei ole ryhmää voivat tulla myös johonkin miniprojektin aloitustilaisuuteen. Jos mikään aika ei käy, ota *välittömästi* yhteyttä kurssin vastuuhenkilöön
 * Ryhmän saa myös muodostaa etukäteen ennen maanantain luentoa. Ryhmän koko on 4-5 henkilöä.
 
 h2. Työn eteneminen
