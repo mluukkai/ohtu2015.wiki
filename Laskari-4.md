@@ -309,7 +309,7 @@ Tarkastellaan edelliseltä viikolta tutun toiminnallisuuden tarjoamaa esimerkkip
 
 Hae projekti ja käynnistä se komennolla
 
-```shell
+```sh
 mvn jetty:run
 ```
 
@@ -317,7 +317,7 @@ Jetty on keyvt HTTP-palvelin ja Servlettien ajoympäristö. Projektiin on konfig
 
 Jos koneellasi on jo jotain muuta portissa 8090, voit konfiguroida sovelluksen käynnistymään johonkin muuhun porttiin esim. 9999:n seuraavasti:
 
-```shell
+```sh
 mvn -D jetty.port=9999 jetty:run
 ```
 
