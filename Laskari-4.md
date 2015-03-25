@@ -18,7 +18,7 @@ Olemme jo muutamaan otteeseen (esim. Nhl-Statsreader-tehtävässä viikolla 2) r
 
 Kuten pian huomaamme, mock-oliot eivät ole pelkkiä "tynkäolioita", mockien avulla voi myös varmistaa että testattava luokka kutsuu olioiden metodeja asiaankuuluvalla tavalla.
 
-Tutustumme nyt [Mockito-nimiseen](http://code.google.com/p/mockito/) mock-kirjastoon. Muita vaihtoehtoja esim.
+Tutustumme nyt [Mockito-nimiseen](https://github.com/mockito/mockito) mock-kirjastoon. Muita vaihtoehtoja esim.
 
 * [Easy Mock](http://www.easymock.org/)
 * [jmock](http://www.jmock.org/)
