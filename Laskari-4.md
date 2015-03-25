@@ -107,7 +107,7 @@ Testin lopussa varmistetaan, että pankin mockolioa on kutsuttu oikeilla paramet
 
 Tutustu projektiin ja sen kaikkiin testeihin.
 
-Mockiton dokumentaatio: [http://docs.mockito.googlecode.com/hg/latest/org/mockito/Mockito.html](http://docs.mockito.googlecode.com/hg/latest/org/mockito/Mockito.html)
+Mockiton dokumentaatio: <http://site.mockito.org/mockito/docs/current/org/mockito/Mockito.html>
 
 ## 2. Yksikkötestaus ja riippuvuudet: Mockito, osa 2
 
