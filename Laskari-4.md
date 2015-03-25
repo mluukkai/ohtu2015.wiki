@@ -28,14 +28,14 @@ Hae repositorion <https://github.com/mluukkai/ohtu2015> hakemistossa __viikko4/M
 Kaupan toimintaperiaate on yksinkertainen:
 
 ``` java
-    Pankki myNetBank = new Pankki();
-    Viitegeneraattori viitteet = new Viitegeneraattori();
-    Kauppa kauppa = new Kauppa(myNetBank, viitteet);
-        
-    kauppa.aloitaOstokset();
-    kauppa.lisaaOstos(5);
-    kauppa.lisaaOstos(7);
-    kauppa.maksa("1111");
+Pankki myNetBank = new Pankki();
+Viitegeneraattori viitteet = new Viitegeneraattori();
+Kauppa kauppa = new Kauppa(myNetBank, viitteet);
+
+kauppa.aloitaOstokset();
+kauppa.lisaaOstos(5);
+kauppa.lisaaOstos(7);
+kauppa.maksa("1111");
 ``` 
 
 Ostokset aloitetaan tekemällä metodikutsu <code>aloitaOstokset</code>. Tämän jälkeen "ostoskoriin" lisätään tuotteita joiden hinta kerrotaan metodin <code>lisaaOstos</code> parametrina. Ostokset lopetetaan kutsumalla metodia <code>maksa</code> joka saa parametrikseen tilinumeron jolta summa veloitetaan.
@@ -48,29 +48,29 @@ Testeissä kaupan riippuvuudet (Pankki ja Viitegeneraattori) on määritelty moc
 Seuraavassa testi, joka testaa, että kauppa kutsuu pankin metodia oikealla tilinumerolla ja summalla:
 
 ``` java
-    @Test
-    public void kutsutaanPankkiaOikeallaTilinumerollaJaSummalla() {
-        Pankki mockPankki = mock(Pankki.class);
-        Viitegeneraattori mockViite = mock(Viitegeneraattori.class);
+@Test
+public void kutsutaanPankkiaOikeallaTilinumerollaJaSummalla() {
+    Pankki mockPankki = mock(Pankki.class);
+    Viitegeneraattori mockViite = mock(Viitegeneraattori.class);
 
-        kauppa = new Kauppa(mockPankki, mockViite);
+    kauppa = new Kauppa(mockPankki, mockViite);
 
-        kauppa.aloitaOstokset();
-        kauppa.lisaaOstos(5);
-        kauppa.lisaaOstos(5);
-        kauppa.maksa("1111");
+    kauppa.aloitaOstokset();
+    kauppa.lisaaOstos(5);
+    kauppa.lisaaOstos(5);
+    kauppa.maksa("1111");
 
-        verify(mockPankki).maksa(eq("1111"), eq(10), anyInt());
-    }
+    verify(mockPankki).maksa(eq("1111"), eq(10), anyInt());
+}
 ``` 
 
 Testi siis aloittaa luomalla kaupan riippuvuuksista mock-oliot:
 
 ``` java
-        Pankki mockPankki = mock(Pankki.class);
-        Viitegeneraattori mockViite = mock(Viitegeneraattori.class);
+Pankki mockPankki = mock(Pankki.class);
+Viitegeneraattori mockViite = mock(Viitegeneraattori.class);
 
-        kauppa = new Kauppa(mockPankki, mockViite);
+kauppa = new Kauppa(mockPankki, mockViite);
 ``` 
 
 kyseessä siis eivät ole normaalit oliot vaan normaaleja olioita "matkivat" valeoliot, jotka myös pystyvät tarkastamaan että niiden metodeja on kutsuttu oikein parametrein. 
@@ -78,29 +78,29 @@ kyseessä siis eivät ole normaalit oliot vaan normaaleja olioita "matkivat" val
 Testi tarkastaa, että kaupalle tehdyt metodikutsut aiheuttavat sen, että pankin mock-olion metodia <code>maksa</code> on kutsuttu oikeilla parametreilla. Kolmanteen parametriin eli tilinumeroon ei kiinnitetä huomiota:
 
 ``` java
-    verify(mockPankki).maksa(eq("1111"), eq(10), anyInt());
+verify(mockPankki).maksa(eq("1111"), eq(10), anyInt());
 ``` 
 
 Mock-olioille tehtyjen metodikutsujen paluuarvot on myös mahdollista määritellä. Seuraavassa määritellään, että viitegeneraattori palauttaa arvon 55 kun sen metodia <code>seuraava</code> kutsutaan:
 
-``` java
-    @Test
-    public void kaytetaanMaksussaPalautettuaViiteta() {
-        Pankki mockPankki = mock(Pankki.class);
-        Viitegeneraattori mockViite = mock(Viitegeneraattori.class);
-        
-        // määritellään viitegeneraattorin metodikutsun vastaus
-        when(mockViite.seruaava()).thenReturn(55);
+```java
+@Test
+public void kaytetaanMaksussaPalautettuaViiteta() {
+    Pankki mockPankki = mock(Pankki.class);
+    Viitegeneraattori mockViite = mock(Viitegeneraattori.class);
 
-        kauppa = new Kauppa(mockPankki, mockViite);
+    // määritellään viitegeneraattorin metodikutsun vastaus
+    when(mockViite.seruaava()).thenReturn(55);
 
-        kauppa.aloitaOstokset();
-        kauppa.lisaaOstos(5);
-        kauppa.lisaaOstos(5);
-        kauppa.maksa("1111");
+    kauppa = new Kauppa(mockPankki, mockViite);
 
-        verify(mockPankki).maksa(eq("1111"), eq(10), eq(55));
-    }
+    kauppa.aloitaOstokset();
+    kauppa.lisaaOstos(5);
+    kauppa.lisaaOstos(5);
+    kauppa.maksa("1111");
+
+    verify(mockPankki).maksa(eq("1111"), eq(10), eq(55));
+}
 ``` 
 
 Testin lopussa varmistetaan, että pankin mockolioa on kutsuttu oikeilla parametrinarvoilla, eli kolmantena parametrina tulee olla viitegeneraattorin palauttama arvo.
@@ -117,7 +117,7 @@ Tässä tehtävässä on tarkoitus testata ja täydentää luokkaa <code>Kassapa
 
 Projektissa on valmiina kaksi testiä:
 
-``` java
+```java
 public class KassapaateTest {
     
     Kassapaate kassa;
@@ -181,32 +181,32 @@ Tehdään näistä testissä Mockitolla mockatut versiot.
 Seuraavassa esimerkkinä testi, joka testaa, että ostostapahtuman jälkeen pankin metodia __tilisiirto__ on kutsuttu:
 
 ``` java
-    @Test
-    public void ostoksenPaaytyttyaPankinMetodiaTilisiirtoKutsutaan() {
-        // luodaan ensin mock-oliot
-        Pankki pankki = mock(Pankki.class);
-        
-        Viitegeneraattori viite = mock(Viitegeneraattori.class);
-        // määritellään että viitegeneraattori palauttaa viitten 42
-        when(viite.uusi()).thenReturn(42);
+@Test
+public void ostoksenPaaytyttyaPankinMetodiaTilisiirtoKutsutaan() {
+    // luodaan ensin mock-oliot
+    Pankki pankki = mock(Pankki.class);
+    
+    Viitegeneraattori viite = mock(Viitegeneraattori.class);
+    // määritellään että viitegeneraattori palauttaa viitten 42
+    when(viite.uusi()).thenReturn(42);
 
-        Varasto varasto = mock(Varasto.class);
-        // määritellään että tuote numero 1 on maito jonka hinta on 5 ja saldo 1
-        when(varasto.saldo(1)).thenReturn(10); 
-        when(varasto.haeTuote(1)).thenReturn(new Tuote(1, "maito", 5));
+    Varasto varasto = mock(Varasto.class);
+    // määritellään että tuote numero 1 on maito jonka hinta on 5 ja saldo 1
+    when(varasto.saldo(1)).thenReturn(10); 
+    when(varasto.haeTuote(1)).thenReturn(new Tuote(1, "maito", 5));
 
-        // sitten testattava kauppa 
-        Kauppa k = new Kauppa(varasto, pankki, viite);              
+    // sitten testattava kauppa 
+    Kauppa k = new Kauppa(varasto, pankki, viite);              
 
-        // tehdään ostokset
-        k.aloitaAsiointi();
-        k.lisaaKoriin(1);     // ostetaan tuotetta numero 1 eli maitoa
-        k.tilimaksu("pekka", "12345");
+    // tehdään ostokset
+    k.aloitaAsiointi();
+    k.lisaaKoriin(1);     // ostetaan tuotetta numero 1 eli maitoa
+    k.tilimaksu("pekka", "12345");
 
-        // sitten suoritetaan varmistus, että pankin metodia tilisiirto on kutsuttu
-        verify(pankki).tilisiirto(anyString(), anyInt(), anyString(), anyString(),anyInt());   
-        // toistaiseksi ei välitetty kutsussa käytetyistä parametreista
-    }
+    // sitten suoritetaan varmistus, että pankin metodia tilisiirto on kutsuttu
+    verify(pankki).tilisiirto(anyString(), anyInt(), anyString(), anyString(),anyInt());   
+    // toistaiseksi ei välitetty kutsussa käytetyistä parametreista
+}
 ```
 
 Tee seuraavat testit:
@@ -225,7 +225,7 @@ Tarkasta vanhan ystävämme coberturan avulla mikä on luokan Kauppa testauskatt
 
 Muista lisätä pom.xml-tiedoston riippuvuuksiin mockito:
 
-```java
+```xml
 <dependency>
      <groupId>org.mockito</groupId>
      <artifactId>mockito-all</artifactId>
@@ -237,7 +237,7 @@ Muista lisätä pom.xml-tiedoston riippuvuuksiin mockito:
 
 Lisää testitiedostoosi import:
 
-``` java
+```java
 import static org.mockito.Mockito.*;
 ```
 
@@ -317,7 +317,7 @@ Jetty on keyvt HTTP-palvelin ja Servlettien ajoympäristö. Projektiin on konfig
 
 Jos koneellasi on jo jotain muuta portissa 8090, voit konfiguroida sovelluksen käynnistymään johonkin muuhun porttiin esim. 9999:n seuraavasti:
 
-``` java
+```shell
 mvn -D jetty.port=9999 jetty:run
 ```
 
@@ -329,27 +329,27 @@ Eli tutustu nyt sovelluksen rakenteeseen ja toiminnallisuuteen. Saat sammutettua
 
 Web-selaimen simulointi onnistuu mukavasti [Selenium WebDriver](http://docs.seleniumhq.org/projects/webdriver/) -kirjaston avulla. Edellisessä tehtävässä olevassa projektissa on luokassa __ohtu.Tester.java__ pääohjelma, jonka koodi on seuraava:
 
-``` java
+```java
 public static void main(String[] args) {
-        WebDriver driver = new HtmlUnitDriver();
- 
-        driver.get("http://localhost:8090");
-        System.out.println( driver.getPageSource() );
-        WebElement element = driver.findElement(By.linkText("login"));
-        element.click();
- 
-        System.out.println("==");
- 
-        System.out.println( driver.getPageSource() );
-        element = driver.findElement(By.name("username"));
-        element.sendKeys("pekka");
-        element = driver.findElement(By.name("password"));
-        element.sendKeys("akkep");
-        element = driver.findElement(By.name("login"));
-        element.submit();
- 
-        System.out.println("==");
-        System.out.println( driver.getPageSource() );
+    WebDriver driver = new HtmlUnitDriver();
+
+    driver.get("http://localhost:8090");
+    System.out.println( driver.getPageSource() );
+    WebElement element = driver.findElement(By.linkText("login"));
+    element.click();
+
+    System.out.println("==");
+
+    System.out.println( driver.getPageSource() );
+    element = driver.findElement(By.name("username"));
+    element.sendKeys("pekka");
+    element = driver.findElement(By.name("password"));
+    element.sendKeys("akkep");
+    element = driver.findElement(By.name("login"));
+    element.submit();
+
+    System.out.println("==");
+    System.out.println( driver.getPageSource() );
 }
 ```
 
@@ -361,7 +361,7 @@ Katso mitä ohjelma tulostaa.
 
 Tester-ohjelmassa luodaan alussa selainta simuloiva olio __WebDriver driver__. Tämän jälkeen "mennään" selaimella osoitteeseen __localhost:8090__ ja tulostetaan sivun lähdekoodi. Tämän jälkeen haetaan sivulta elementti, jossa on linkkiteksti __login__ eli
 
-``` java
+```java
 WebElement element = driver.findElement(By.linkText("login"));
 ```
 
