@@ -353,15 +353,13 @@ public static void main(String[] args) {
 }
 ```
 
-**HUOM** koodissasi saatta olla vielä virheellisesti <code>driver.get("http://localhost:8080");</code>, jos näin on, korjaa portin numeroksi **8090**.
-
 Käynnistä sovellus edellisen tehtävän tapaan komentoriviltä. Varmista selaimella että sovellus on päällä.
 
 Aja Tester.java:ssa oleva ohjelma. Esim. NetBeansilla tämä onnistuu valitsemalla tiedoston nimen kohdalta oikealla hiiren napilla "Run file".
 
 Katso mitä ohjelma tulostaa.
 
-Tester-ohjelmassa luodaan alussa selainta simuloiva olio __WebDriver driver__. Tämän jälkeen "mennään" selaimella osoitteeseen __localhost:8080__ ja tulostetaan sivun lähdekoodi. Tämän jälkeen haetaan sivulta elementti, jossa on linkkiteksti __login__ eli
+Tester-ohjelmassa luodaan alussa selainta simuloiva olio __WebDriver driver__. Tämän jälkeen "mennään" selaimella osoitteeseen __localhost:8090__ ja tulostetaan sivun lähdekoodi. Tämän jälkeen haetaan sivulta elementti, jossa on linkkiteksti __login__ eli
 
 ``` java
 WebElement element = driver.findElement(By.linkText("login"));
