@@ -309,7 +309,7 @@ Tarkastellaan edelliseltä viikolta tutun toiminnallisuuden tarjoamaa esimerkkip
 
 Hae projekti ja käynnistä se komennolla
 
-``` java
+```shell
 mvn jetty:run
 ```
 
