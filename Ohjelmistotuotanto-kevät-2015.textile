@@ -188,7 +188,7 @@ taustamateriaalia
 
 h3. Laskarit 4
 
-* "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari4.md
+* "tehtävät":Laskari-4
 
 h3. miniprojektin aloitus
 
@@ -227,7 +227,7 @@ taustamateriaalia
 
 h3. Laskarit 5
 
-* "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari5.md
+* "tehtävät":Laskari-5
 
 h3. miniprojekti: sprintin 1 demo ja sprintin 2 suunnittelu
 
@@ -259,7 +259,7 @@ taustamateriaalia
 
 h3. Laskarit 6
 
-* "tehtävät":https://github.com/mluukkai/ohtu2015/blob/master/web/laskari6.md
+* "tehtävät":Laskari-6
 
 h3. miniprojekti: sprintin 2 demo ja sprintin 3 suunnittelu
 
