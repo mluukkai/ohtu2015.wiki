@@ -24,7 +24,7 @@ Tiistai 31.3. 11.00 - 12.00 BK107
 
 Keskiviikko 1.4. 09.00 - 10.00 BK107
 
-1.
+1. Placeholder (first team should remove this)
 2.
 3.
 4.
