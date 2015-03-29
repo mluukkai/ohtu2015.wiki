@@ -10,7 +10,7 @@ h2. Ajankohtaista
 * maanantaiden 30.3. ja 13.4. luennot kestävät hieman normaalia kahta tuntia kauemmin
 * kurssin _viimeinen_ luento siirretty tiistaille 14.4. klo 12-14
 * aiemmin ilmoitetusta poiketen ma 20.4. siis ei ole luentoa
-* kurssin irc-kanava #ohtu2015 
+* kurssin irc-kanava "#ohtu2015":http://chat.mibbit.com/?server=ircnet.eversible.com&channel=%23ohtu2015
 * Ohjausajat löydät kunkin viikon Laskari-sivulta
 
 h2. Linkkejä
