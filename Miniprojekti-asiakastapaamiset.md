@@ -4,7 +4,8 @@ Ensimm채isess채 asiakastapaamisessa on l채sn채 monta ryhm채채 samaan aikaan. My�
 
 Kuhunkin tapaamiskertaan mahtuu korkeintaan 9 ryhm채채.
 
-Maanantai 30.3. 16:15 - 17:15 BK107
+## Maanantai 30.3. 16:15 - 17:15 BK107
+
 1. DROP TABLE groups
 2. unknownpotato
 3. Cyborg Ducks
@@ -15,7 +16,7 @@ Maanantai 30.3. 16:15 - 17:15 BK107
 8. &nbsp;
 9. &nbsp;
 
-Tiistai 31.3. 11.00 - 12.00 BK107
+## Tiistai 31.3. 11.00 - 12.00 BK107
 
 1. Farssi
 2. gg ez
@@ -27,7 +28,7 @@ Tiistai 31.3. 11.00 - 12.00 BK107
 8. &nbsp;
 9. &nbsp;
 
-Keskiviikko 1.4. 09.00 - 10.00 BK107
+## Keskiviikko 1.4. 09.00 - 10.00 BK107
 
 1. &nbsp;
 2. &nbsp;
