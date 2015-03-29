@@ -7,17 +7,14 @@ Kuhunkin tapaamiskertaan mahtuu korkeintaan 9 ryhmää.
 Maanantai 30.3. 16:15 - 17:15 BK107
 
 1. DROP TABLE groups
-
 2. unknownpotato
-
 3. Cyborg Ducks
-
-4.
-5.
-6.
-7.
-8.
-9.
+4. &nbsp;
+5. &nbsp;
+6. &nbsp;
+7. &nbsp;
+8. &nbsp;
+9. &nbsp;
 
 Tiistai 31.3. 11.00 - 12.00 BK107
 
