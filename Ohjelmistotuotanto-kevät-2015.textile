@@ -270,4 +270,4 @@ h2. Viikko 7
 
 h3. miniprojekti, loppudemot
 
-* miniprojektin kolmannen sprintin demot 28. ja 29.4
+* miniprojektin kolmannen sprintin demot 29.4. 10-12
