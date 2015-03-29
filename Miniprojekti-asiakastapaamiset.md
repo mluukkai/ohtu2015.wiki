@@ -41,3 +41,7 @@ Keskiviikko 1.4. 09.00 - 10.00 BK107
 9. &nbsp;
 
 # Loput asiakastapaamiset
+
+- Toinen asiakastapaaminen 13.4. - 17.4.
+- Kolmas asiakastapaaminen 20.4. - 24.4.
+- Loppudemo 29.4. kello 10:15 - 11:45 salissa CK112
