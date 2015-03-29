@@ -17,6 +17,16 @@ h2. Ryhmän muodostaminen
 * Ne joilla ei ole ryhmää voivat tulla myös johonkin miniprojektin aloitustilaisuuteen. Jos mikään aloitustapaamisen aika ei käy, ota *välittömästi* yhteyttä kurssin vastuuhenkilöön.
 * Ryhmän saa myös muodostaa etukäteen ennen maanantain luentoa. Ryhmän koko on 4-5 henkilöä.
 
+h2. Ensimmäinen asiakastapaaminen
+
+Ryhmän tulee varmistaa että ryhmä on
+
+1. rekisteröitynyt sivulle http://ohtustats-2015.herokuapp.com/miniprojects,
+2. varannut ensimmäisen asiakastapaamisajan
+3. luonut tyhjän GitHub-repositorion.
+
+Ryhmän ei tarvitse tehdä mitään muuta ennen ensimmäistä asiakastapaamista. Asiakastapaamisessa tulee tuntea viikolla 2 käsitellyt termit User Story, Product backlog ja Sprint backlog. 
+
 h2. Työn eteneminen
 
 h3. viikko 4
