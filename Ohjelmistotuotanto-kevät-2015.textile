@@ -1,13 +1,17 @@
 Kurssilla käsitellään ohjelmistotuotantoprojektien hallinnan, työvaiheiden ja työvälineiden perusteita. Erityinen painotus ketterissä ohjelmistotutantomenetelmissä.
 
-Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtävät ja ns. "miniprojektin":https://github.com/mluukkai/ohtu2015/wiki/miniprojekti 
+Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtävät ja ns. 
 
 *kurssin opetusjärjestelyt ja arvosteluperusteet on kuvattu tarkemmin "luennon 1 kalvoilta":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento1.pdf?raw=true*
 
 h2. Ajankohtaista
 
+* "miniprojekti":https://github.com/mluukkai/ohtu2015/wiki/miniprojekti alkaa!
+* maanantaiden 30.3. ja 13.4. luennot kestävät hieman normaalia kahta tuntia kauemmin
+* kurssin _viimeinen_ luento siirretty tiistaille 14.4. klo 12-14
+* aiemmin ilmoitetusta poiketen ma 20.4. siis ei ole luentoa
 * kurssin irc-kanava #ohtu2015 
-* Ohjausajat löydät kunkin viikon Laskari sivulta
+* Ohjausajat löydät kunkin viikon Laskari-sivulta
 
 h2. Linkkejä
 * kalvot "1":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento1.pdf?raw=true "2":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento2.pdf?raw=true "3":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento3.pdf?raw=true "4":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento4.pdf?raw=true "5":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento5.pdf?raw=true "6":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento6.pdf?raw=true "7":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento7.pdf?raw=true "8":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento8.pdf?raw=true
@@ -198,8 +202,6 @@ h2. Viikko 5
 
 **HUOM:** pääsisiloma 2.-8.4.
 
-*viikolla vain yksi luento*
-
 h3. luento 9: ma 13.4. B123 klo 14-17
 
 * ohjelmiston suunnittelu osa 2
@@ -225,17 +227,7 @@ taustamateriaalia
 * "http://sourcemaking.com/design_patterns/facade":http://sourcemaking.com/design_patterns/facade
 * "http://sourcemaking.com/design_patterns/observer":http://sourcemaking.com/design_patterns/observer
 
-h3. Laskarit 5
-
-* "tehtävät":Laskari-5
-
-h3. miniprojekti: sprintin 1 demo ja sprintin 2 suunnittelu
-
-h2. Viikko 6
-
-*viikolla vain yksi luento*
-
-h3. luento 10: ma 20.4. B123 klo 14-17
+h3. luento 10: ti 14.4. CK112 klo 12-14
 
 * ohjelmiston suunnittelu osa 3
 ** koodinhajut
@@ -256,6 +248,15 @@ taustamateriaalia
 * "http://www.codinghorror.com/blog/2006/05/code-smells.html":http://www.codinghorror.com/blog/2006/05/code-smells.html
 * "http://sourcemaking.com/refactoring":http://sourcemaking.com/refactoring
 * "Survey on agile and lean usage in Finnish software industry":http://dl.acm.org/citation.cfm?id=2372251.2372275&coll=DL&dl=GUIDE
+h3. Laskarit 5
+
+* "tehtävät":Laskari-5
+
+h3. miniprojekti: sprintin 1 demo ja sprintin 2 suunnittelu
+
+h2. Viikko 6
+
+*viikolla ei luentoja*
 
 h3. Laskarit 6
 
@@ -265,7 +266,7 @@ h3. miniprojekti: sprintin 2 demo ja sprintin 3 suunnittelu
 
 h2. Viikko 7
 
-*viikolla ei ehkä luentoa*
+*viikolla ei luentoja*
 
 h3. miniprojekti, loppudemot
 
