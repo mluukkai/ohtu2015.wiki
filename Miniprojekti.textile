@@ -21,7 +21,7 @@ h2. Ensimmäinen asiakastapaaminen
 
 Ryhmän tulee varmistaa että ryhmä on
 
-# rekisteröitynyt sivulle http://ohtustats-2015.herokuapp.com/miniprojects,
+# rekisteröitynyt sivulle "http://ohtustats-2015.herokuapp.com/miniprojects":http://ohtustats-2015.herokuapp.com/miniprojects
 # varannut ensimmäisen asiakastapaamisajan
 # luonut tyhjän GitHub-repositorion.
 
