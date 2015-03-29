@@ -20,24 +20,24 @@ Tiistai 31.3. 11.00 - 12.00 BK107
 
 1. Farssi
 2. gg ez
-3.
-4.
-5.
-6.
-7. 
-8. 
-9. 
+3. &nbsp;
+4. &nbsp;
+5. &nbsp;
+6. &nbsp;
+7. &nbsp;
+8. &nbsp;
+9. &nbsp;
 
 Keskiviikko 1.4. 09.00 - 10.00 BK107
 
-1. Placeholder (first team should remove this)
-2.
-3.
-4.
-5.
-6.
-7. 
-8. 
-9. 
+1. &nbsp;
+2. &nbsp;
+3. &nbsp;
+4. &nbsp;
+5. &nbsp;
+6. &nbsp;
+7. &nbsp;
+8. &nbsp;
+9. &nbsp;
 
 # Loput asiakastapaamiset
