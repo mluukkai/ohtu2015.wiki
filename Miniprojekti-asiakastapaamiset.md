@@ -47,13 +47,15 @@ Kuhunkin tapaamiskertaan mahtuu korkeintaan 9 ryhmää.
 - Loppudemo 29.4. kello 10:15 - 11:45 salissa CK112
 
 ## Asiakas: Leo Leppänen (Loezi)
-Maanantaina 10:00 - 10:15 (ryhmän nimi tähän) 
-Maanantaina 10:15 - 10:30 (ryhmän nimi tähän)
-Maanantaina 10:30 - 10:45 (ryhmän nimi tähän)
-Maanantaina 16:15 - 16:30 (ryhmän nimi tähän)
-Maanantaina 16: 30 - 16:45 (ryhmän nimi tähän)
-Tiistaina         10:15 - 10:30 (ryhmän nimi tähän)
-Tiistaina         10:30 - 10:45 (ryhmän nimi tähän)
+Päivä|Aika|Ryhmä
+-----|:---|:----
+Maanantaina|10:00 - 10:15|(ryhmän nimi tähän) 
+Maanantaina|10:15 - 10:30|(ryhmän nimi tähän)
+Maanantaina|10:30 - 10:45|(ryhmän nimi tähän)
+Maanantaina|16:15 - 16:30|(ryhmän nimi tähän)
+Maanantaina|16: 30 - 16:45|(ryhmän nimi tähän)
+Tiistaina|10:15 - 10:30|(ryhmän nimi tähän)
+Tiistaina|10:30 - 10:45|(ryhmän nimi tähän)
 
 ## Asiakas: Joni Salmi (doge)
 Maanantaina 16:15 - 16:30 (ryhmän nimi tähän)
