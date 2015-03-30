@@ -58,7 +58,7 @@ Tiistaina|10:30 - 10:45|
 ## Asiakas: Joni Salmi (doge)
 Päivä|Aika|Ryhmä
 -----|:---|:----
-Maanantaina|16:45 - 17:00|
+Maanantaina|16:45 - 17:00|Anon potato
 Maanantaina|17:00 - 17:15|
 Maanantaina|17:15 - 17:30|
 Maanantaina|17:30 - 17:45|
