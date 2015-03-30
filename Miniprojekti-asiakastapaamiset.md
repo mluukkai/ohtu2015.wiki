@@ -20,7 +20,7 @@ Kuhunkin tapaamiskertaan mahtuu korkeintaan 9 ryhmää.
 
 1. Farssi
 2. gg ez
-3. &nbsp;
+3. Diplodocus
 4. &nbsp;
 5. &nbsp;
 6. &nbsp;
