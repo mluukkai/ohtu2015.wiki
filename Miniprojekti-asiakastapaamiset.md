@@ -10,7 +10,7 @@ Kuhunkin tapaamiskertaan mahtuu korkeintaan 9 ryhmää.
 2. unknownpotato
 3. Cyborg Ducks
 4. jesh.io
-5. &nbsp;
+5. ESAT
 6. &nbsp;
 7. &nbsp;
 8. &nbsp;
@@ -30,7 +30,7 @@ Kuhunkin tapaamiskertaan mahtuu korkeintaan 9 ryhmää.
 
 ## Keskiviikko 1.4. 09.00 - 10.00 BK107
 
-1. Anonyymit
+1. &nbsp;
 2. &nbsp;
 3. &nbsp;
 4. &nbsp;
@@ -71,7 +71,7 @@ Maanantaina|11:00 - 11:15|
 Maanantaina|11:15 - 11:30|
 Maanantaina|11:30 - 11:45|jesh.io
 Maanantaina|11:45 - 12:00|DROP TABLE groups
-Tiistaina|11:00 - 11:15| Anonyymit
+Tiistaina|11:00 - 11:15| ESAT
 Tiistaina|11:15 - 11:30|
 Tiistaina|11:30 - 11:45|
 Tiistaina|11:45 - 12:00|
