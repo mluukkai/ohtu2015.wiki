@@ -12,7 +12,7 @@ Kuhunkin tapaamiskertaan mahtuu korkeintaan 9 ryhmää.
 4. jesh.io
 5. ESAT
 6. Deadline
-7. &nbsp;
+7. Hämmentyneet Haxaajat
 8. &nbsp;
 9. &nbsp;
 
