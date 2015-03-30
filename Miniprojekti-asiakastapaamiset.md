@@ -24,7 +24,7 @@ Kuhunkin tapaamiskertaan mahtuu korkeintaan 9 ryhmää.
 4. Superryhmä
 5. Babylon 5
 6. Huppu Osaajat
-7. &nbsp;
+7. bugfarm
 8. &nbsp;
 9. &nbsp;
 
