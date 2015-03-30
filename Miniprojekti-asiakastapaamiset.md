@@ -11,7 +11,7 @@ Kuhunkin tapaamiskertaan mahtuu korkeintaan 9 ryhmää.
 3. Cyborg Ducks
 4. jesh.io
 5. ESAT
-6. &nbsp;
+6. Deadline
 7. &nbsp;
 8. &nbsp;
 9. &nbsp;
