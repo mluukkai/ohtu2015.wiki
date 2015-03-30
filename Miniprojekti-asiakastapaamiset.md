@@ -22,7 +22,7 @@ Kuhunkin tapaamiskertaan mahtuu korkeintaan 9 ryhmää.
 2. gg ez
 3. Diplodocus
 4. Superryhmä
-5. &nbsp;
+5. Babylon 5
 6. &nbsp;
 7. &nbsp;
 8. &nbsp;
