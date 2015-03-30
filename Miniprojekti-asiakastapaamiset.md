@@ -73,5 +73,5 @@ Maanantaina|11:30 - 11:45|jesh.io
 Maanantaina|11:45 - 12:00|DROP TABLE groups
 Tiistaina|11:00 - 11:15| ESAT
 Tiistaina|11:15 - 11:30| bugfarm
-Tiistaina|11:30 - 11:45|
+Tiistaina|11:30 - 11:45| Hämmentyneet Haxaajat
 Tiistaina|11:45 - 12:00|Huppu Osaajat
