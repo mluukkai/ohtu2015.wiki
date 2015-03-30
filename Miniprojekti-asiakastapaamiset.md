@@ -30,7 +30,7 @@ Kuhunkin tapaamiskertaan mahtuu korkeintaan 9 ryhmää.
 
 ## Keskiviikko 1.4. 09.00 - 10.00 BK107
 
-1. &nbsp;
+1. Anonyymit
 2. &nbsp;
 3. &nbsp;
 4. &nbsp;
