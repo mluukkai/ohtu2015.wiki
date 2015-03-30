@@ -13,7 +13,7 @@ Kuhunkin tapaamiskertaan mahtuu korkeintaan 9 ryhmää.
 5. ESAT
 6. Deadline
 7. Hämmentyneet Haxaajat
-8. &nbsp;
+8. Jeesusteippaajat
 9. &nbsp;
 
 ## Tiistai 31.3. 11.00 - 12.00 BK107
