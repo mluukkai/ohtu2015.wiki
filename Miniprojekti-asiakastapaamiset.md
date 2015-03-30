@@ -25,7 +25,7 @@ Kuhunkin tapaamiskertaan mahtuu korkeintaan 9 ryhmää.
 5. Babylon 5
 6. Huppu Osaajat
 7. bugfarm
-8. &nbsp;
+8. karvattomat_apinat
 9. &nbsp;
 
 ## Keskiviikko 1.4. 09.00 - 10.00 BK107
