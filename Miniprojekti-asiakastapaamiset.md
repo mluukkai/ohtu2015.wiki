@@ -23,7 +23,7 @@ Kuhunkin tapaamiskertaan mahtuu korkeintaan 9 ryhmää.
 3. Diplodocus
 4. Superryhmä
 5. Babylon 5
-6. &nbsp;
+6. Huppu Osaajat
 7. &nbsp;
 8. &nbsp;
 9. &nbsp;
