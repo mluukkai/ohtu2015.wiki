@@ -52,7 +52,7 @@ Päivä|Aika|Ryhmä
 Maanantaina|10:00 - 10:15| Evil Henchmen
 Maanantaina|10:15 - 10:30|
 Maanantaina|10:30 - 10:45|
-Tiistaina|10:15 - 10:30| Babylon 5
+Tiistaina|09:45 - 10:00| Babylon 5
 Tiistaina|10:30 - 10:45| Superryhmä
 
 ## Asiakas: Joni Salmi (doge)
