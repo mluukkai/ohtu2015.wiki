@@ -67,8 +67,6 @@ Maanantaina|17:45 - 18:00|
 ## Asiakas: Lassi Vapaakallio (Vaakapallo)
 Päivä|Aika|Ryhmä
 -----|:---|:----
-Maanantaina|11:00 - 11:15|
-Maanantaina|11:15 - 11:30|
 Maanantaina|11:30 - 11:45|jesh.io
 Maanantaina|11:45 - 12:00|DROP TABLE groups
 Tiistaina|11:00 - 11:15| ESAT
