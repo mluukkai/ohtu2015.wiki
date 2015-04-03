@@ -307,7 +307,7 @@ Tavoitteena on tehdä ohjelma, joka ottaa komentoriviparametrina opiskelijanumer
 
 Ohjelmassa tarvitaan muutamaa kirjastoa:
 
-* HTTP-pyynnön tekemiseen [http://hc.apache.org/httpclient-3.x/](http://hc.apache.org/httpclient-3.x/)
+* HTTP-pyynnön tekemiseen <http://hc.apache.org/httpcomponents-client-4.4.x/>
 * InputStreamin merkkijonoksi muuttamiseen [http://commons.apache.org/io/](http://commons.apache.org/io/)
 * json-muotoisen merkkijonon muuttaminen olioksi [http://code.google.com/p/google-gson/](http://code.google.com/p/google-gson/)
 
