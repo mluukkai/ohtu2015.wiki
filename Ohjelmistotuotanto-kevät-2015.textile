@@ -6,15 +6,15 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 h2. Ajankohtaista
 
-* "miniprojekti":https://github.com/mluukkai/ohtu2015/wiki/miniprojekti alkaa!
-* maanantaiden 30.3. ja 13.4. luennot kestävät hieman normaalia kahta tuntia kauemmin
+* "miniprojekti":https://github.com/mluukkai/ohtu2015/wiki/miniprojekti menossa
+* maanantain 13.4. luento kestää hieman normaalia kahta tuntia kauemmin
 * kurssin _viimeinen_ luento siirretty tiistaille 14.4. klo 12-14
 * aiemmin ilmoitetusta poiketen ma 20.4. siis ei ole luentoa
 * kurssin irc-kanava "#ohtu2015":http://chat.mibbit.com/?server=ircnet.eversible.com&channel=%23ohtu2015
 * Ohjausajat löydät kunkin viikon Laskari-sivulta
 
 h2. Linkkejä
-* kalvot "1":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento1.pdf?raw=true "2":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento2.pdf?raw=true "3":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento3.pdf?raw=true "4":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento4.pdf?raw=true "5":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento5.pdf?raw=true "6":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento6.pdf?raw=true "7":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento7.pdf?raw=true "8":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento8.pdf?raw=true
+* kalvot "1":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento1.pdf?raw=true "2":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento2.pdf?raw=true "3":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento3.pdf?raw=true "4":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento4.pdf?raw=true "5":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento5.pdf?raw=true "6":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento6.pdf?raw=true "7":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento7.pdf?raw=true "8":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento8.pdf?raw=true "9":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento9.pdf?raw=true
 
 * laskarit: Sivuvalikossa
 * tehtävien palautus "http://ohtustats-2015.herokuapp.com/":http://ohtustats-2015.herokuapp.com/
