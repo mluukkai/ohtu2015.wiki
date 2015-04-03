@@ -299,9 +299,9 @@ Hae repositorion [https://github.com/mluukkai/ohtu2015](https://github.com/mluuk
 
 * mukana on kohta tarvitsemasi luokka __Submission__ 
 
-Tehdään ohjelma jonka avulla voit lukea kurssilla palauttamiesi tehtävien statistiikan osoitteesta [http://ohtustats.herokuapp.com/](http://ohtustats.herokuapp.com/)
+Tehdään ohjelma jonka avulla voit lukea kurssilla palauttamiesi tehtävien statistiikan osoitteesta [http://ohtustats-2015.herokuapp.com/](http://ohtustats-2015.herokuapp.com/)
 
-Omat palautukset palauttava sivu on __http://ohtustats.herokuapp.com/students/012345678/submissions__, missä __012345678__ siis opiskelijanumerosi. Palvelin palauttaa tietosi [json-muodossa](http://en.wikipedia.org/wiki/JSON)
+Omat palautukset palauttava sivu on __http://ohtustats-2015.herokuapp.com/students/012345678/submissions__, missä __012345678__ siis opiskelijanumerosi. Palvelin palauttaa tietosi [json-muodossa](http://en.wikipedia.org/wiki/JSON)
 
 Tavoitteena on tehdä ohjelma, joka ottaa komentoriviparametrina opiskelijanumeron ja tulostaa palautettujen tehtävien statistiikan ihmisystävällisessä muodossa.
 
@@ -338,7 +338,7 @@ public class Main {
             studentNr = args[0];
         }
 
-        String url = "http://ohtustats.herokuapp.com/students/"+studentNr+"/submissions";
+        String url = "http://ohtustats-2015.herokuapp.com/students/"+studentNr+"/submissions";
 
         HttpClient client = new HttpClient();
         GetMethod method = new GetMethod(url);
@@ -593,4 +593,3 @@ palaute tehtävistä:
 * tee viime viikon tehtävän tapaan pull-request
   * anna tehtävistä palautetta avautuvaan lomakkeeseen
   * huom: jos teeh tehtävät alkuviikosta, voi olla, että edellistä pull-requestiasi ei ole vielä ehditty hyväksyä ja et pääse vielä tekemään uutta requestia
-
