@@ -12,7 +12,7 @@
 
 Maven-projekti konfiguroidaan projektin juuressa olevassa pom.xml-tiedostossa.
 
-Tutkitaan hieman viime viikon tehtävissä 7-11 käytetyn projektin eli repositorion [https://github.com/mluukkai/ohtu2014](https://github.com/mluukkai/ohtu2014) hakemistossa __viikko4/LoginWeb2__ olevan projektin pom.xml:in sisältöä.
+Tutkitaan hieman viime viikon tehtävissä 7-11 käytetyn projektin eli repositorion [https://github.com/mluukkai/ohtu2015](https://github.com/mluukkai/ohtu2015) hakemistossa __viikko4/LoginWeb2__ olevan projektin pom.xml:in sisältöä.
 
 ```xml
 <project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
@@ -295,7 +295,7 @@ Osassa *build* määritellään kääntämiseen liittyvien pluginien toimintaa
 
 ## 2. lisää mavenia: riippuvuuksien lisääminen
 
-Hae repositorion [https://github.com/mluukkai/ohtu2014](https://github.com/mluukkai/ohtu2014) hakemistossa viikko5/TyhjaProjekti lähes tyhjän maven-projektin runko.
+Hae repositorion [https://github.com/mluukkai/ohtu2015](https://github.com/mluukkai/ohtu2015) hakemistossa viikko5/TyhjaProjekti lähes tyhjän maven-projektin runko.
 
 * mukana on kohta tarvitsemasi luokka __Submission__ 
 
@@ -321,7 +321,7 @@ Ota mallia edellisen tehtävän projektista ja määrittele maven-compiler-plugi
 
 Voit ottaa projektisi pohjaksi seuraavan tiedoston:
 
-``` java
+```java
 
 import com.google.gson.Gson;
 import java.io.IOException;
@@ -404,7 +404,7 @@ Mistä on kyse?
 * lisää pom.xml:n plugineihin seuraava:
 
 
-``` java
+```xml
 <build>
         <plugins>
  
@@ -444,7 +444,7 @@ Riippuvuudet sisältävä jar-voidaan myös tehdä käyttämällä mavenin [shad
 
 Määrittele shade-pluginille mainClassin sijainti lisäämällä pom.xml:ääsi seuraava:
 
-``` java
+```xml
 <build>
         <plugins>
  
@@ -497,7 +497,7 @@ Oletetaan että olet repositoriossa, jossa on ainakin kaksi branchia: master ja 
 
 ## 5. git: vahingossa tuhotun tiedoston palautus
 
-* viikon 4 [tehtävässä 6](https://github.com/mluukkai/ohtu2014/blob/master/web/laskari4.md#6-git-t%C3%A4git) palasimme jo menneisyyteen checkouttaamalla tagillä merkittyyn kohtaan
+* viikon 4 [tehtävässä 6](Laskari-4#6-git-t%C3%A4git) palasimme jo menneisyyteen checkouttaamalla tagillä merkittyyn kohtaan
 * katsotaan nyt miten voimme palauttaa jonkun menneisyydessä olevan tilanteen uudelleen voimaan
 * tee tiedosto xxx, lisää ja committaa se
 * poista tiedosto ja committaa
@@ -584,8 +584,8 @@ Tämä oli kurssin viimeinen git-tehtävä. Muista pitää git-rutiiniasi yllä 
 
 tehtävien kirjaus:
 
-* Kirjaa tekemäsi tehtävät [tänne](http://ohtustats.herokuapp.com) 
-  * huom: tehtävien palautuksen deadline on su 13.4. klo 23.59
+* Kirjaa tekemäsi tehtävät [tänne](http://ohtustats-2015.herokuapp.com) 
+  * huom: tehtävien palautuksen deadline on su 19.4. klo 23.59
 
 palaute tehtävistä:
 
