@@ -1,4 +1,4 @@
-## Ohjausta tehtävien tekoon ke klo 10-12 (Pihla UMT) B221, pe 16-18 (doge). Huom. Pääsiäisloman aikana ei ohjausta! 
+## Ohjausta tehtävien tekoon pe 10.4 klo 12-14 (Pihla UMT) & klo 16-18 (doge), B221. Huom. Pääsiäisloman aikana ei ohjausta! 
 
 ### Tehtävien palautuksen deadline su 12.4. klo 23.59
 
