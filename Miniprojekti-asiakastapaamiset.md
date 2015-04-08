@@ -1,4 +1,40 @@
-# Ensimmäinen asiakastapaaminen
+
+
+# Loput asiakastapaamiset
+
+- Toinen asiakastapaaminen 13.4. - 17.4.
+- Kolmas asiakastapaaminen 20.4. - 24.4.
+- Loppudemo 29.4. kello 10:15 - 11:45 salissa CK112
+
+## Asiakas: Leo Leppänen (Loezi)
+Päivä|Aika|Ryhmä
+-----|:---|:----
+Maanantaina|10:00 - 10:15| Evil Henchmen
+Maanantaina|10:15 - 10:30|
+Maanantaina|10:30 - 10:45| Jeesusteippaajat
+Tiistaina|09:45 - 10:00| Babylon 5
+Tiistaina|10:30 - 10:45| Superryhmä
+
+## Asiakas: Joni Salmi (doge)
+Päivä|Aika|Ryhmä
+-----|:---|:----
+Maanantaina|16:45 - 17:00|Anon potato
+Maanantaina|17:00 - 17:15|Diplodocus
+Maanantaina|17:15 - 17:30|Deadline
+Maanantaina|17:30 - 17:45|Cyborg Ducks
+Maanantaina|17:45 - 18:00|
+
+## Asiakas: Lassi Vapaakallio (Vaakapallo)
+Päivä|Aika|Ryhmä
+-----|:---|:----
+Maanantaina|11:30 - 11:45|jesh.io
+Maanantaina|11:45 - 12:00|DROP TABLE groups
+Tiistaina|11:00 - 11:15| ESAT
+Tiistaina|11:15 - 11:30| bugfarm
+Tiistaina|11:30 - 11:45| Hämmentyneet Haxaajat
+Tiistaina|11:45 - 12:00|Huppu Osaajat
+
+# Ensimmäinen asiakastapaaminen (for the logs)
 
 Ensimmäisessä asiakastapaamisessa on läsnä monta ryhmää samaan aikaan. Myöhemmät asiakastapaamiset ovat lyhyempiä ja ryhmäkohtaisia.
 
@@ -39,37 +75,3 @@ Kuhunkin tapaamiskertaan mahtuu korkeintaan 9 ryhmää.
 7. &nbsp;
 8. &nbsp;
 9. &nbsp;
-
-# Loput asiakastapaamiset
-
-- Toinen asiakastapaaminen 13.4. - 17.4.
-- Kolmas asiakastapaaminen 20.4. - 24.4.
-- Loppudemo 29.4. kello 10:15 - 11:45 salissa CK112
-
-## Asiakas: Leo Leppänen (Loezi)
-Päivä|Aika|Ryhmä
------|:---|:----
-Maanantaina|10:00 - 10:15| Evil Henchmen
-Maanantaina|10:15 - 10:30|
-Maanantaina|10:30 - 10:45| Jeesusteippaajat
-Tiistaina|09:45 - 10:00| Babylon 5
-Tiistaina|10:30 - 10:45| Superryhmä
-
-## Asiakas: Joni Salmi (doge)
-Päivä|Aika|Ryhmä
------|:---|:----
-Maanantaina|16:45 - 17:00|Anon potato
-Maanantaina|17:00 - 17:15|Diplodocus
-Maanantaina|17:15 - 17:30|Deadline
-Maanantaina|17:30 - 17:45|Cyborg Ducks
-Maanantaina|17:45 - 18:00|
-
-## Asiakas: Lassi Vapaakallio (Vaakapallo)
-Päivä|Aika|Ryhmä
------|:---|:----
-Maanantaina|11:30 - 11:45|jesh.io
-Maanantaina|11:45 - 12:00|DROP TABLE groups
-Tiistaina|11:00 - 11:15| ESAT
-Tiistaina|11:15 - 11:30| bugfarm
-Tiistaina|11:30 - 11:45| Hämmentyneet Haxaajat
-Tiistaina|11:45 - 12:00|Huppu Osaajat
