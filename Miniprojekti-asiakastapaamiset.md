@@ -10,7 +10,7 @@
 Päivä|Aika|Ryhmä
 -----|:---|:----
 Maanantaina|10:00 - 10:15| Evil Henchmen
-Maanantaina|10:15 - 10:30|
+Maanantaina|10:15 - 10:30| gg ez
 Maanantaina|10:30 - 10:45| Jeesusteippaajat
 Tiistaina|09:45 - 10:00| Babylon 5
 Tiistaina|10:30 - 10:45| Superryhmä
