@@ -22,7 +22,7 @@ Maanantaina|16:45 - 17:00|Anon potato
 Maanantaina|17:00 - 17:15|Diplodocus
 Maanantaina|17:15 - 17:30|Deadline
 Maanantaina|17:30 - 17:45|Cyborg Ducks
-Maanantaina|17:45 - 18:00|
+Maanantaina|17:45 - 18:00|karvattomat_apinat
 
 ## Asiakas: Lassi Vapaakallio (Vaakapallo)
 Päivä|Aika|Ryhmä
