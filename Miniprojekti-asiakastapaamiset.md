@@ -7,13 +7,13 @@
 **Ryhmät joilla ei vielä aikaa seuraavaan asiakastapaamiseen!** Ehdottakaa sopivaa aikaa irkissä dogelle, niin katsotaan mitä voidaan asialle tehdä.
 
 ## Asiakas: Leo Leppänen (Loezi)
-Päivä|Aika|Ryhmä
------|:---|:----
-Maanantaina|10:00 - 10:15| Evil Henchmen
-Maanantaina|10:15 - 10:30| gg ez
-Maanantaina|10:30 - 10:45| Jeesusteippaajat
-Tiistaina|09:45 - 10:00| Babylon 5
-Tiistaina|10:30 - 10:45| Superryhmä
+Päivä|Aika|Paikka|Ryhmä
+-----|:---|:--|:----
+Maanantaina|10:00 - 10:15| B215 | Evil Henchmen
+Maanantaina|10:15 - 10:30| B215 | gg ez
+Maanantaina|10:30 - 10:45| B215 | Jeesusteippaajat
+Tiistaina|09:45 - 10:00| B215 | Babylon 5
+Tiistaina|10:30 - 10:45| B215 | Superryhmä
 
 ## Asiakas: Joni Salmi (doge)
 Päivä|Aika|Ryhmä
