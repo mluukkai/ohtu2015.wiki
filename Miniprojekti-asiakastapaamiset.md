@@ -23,6 +23,7 @@ Maanantaina|17:00 - 17:15|Diplodocus
 Maanantaina|17:15 - 17:30|Deadline
 Maanantaina|17:30 - 17:45|Cyborg Ducks
 Maanantaina|17:45 - 18:00|karvattomat_apinat
+Tiistaina|11:45 - 12:00|Farssi
 
 ## Asiakas: Lassi Vapaakallio (Vaakapallo)
 Päivä|Aika|Ryhmä
