@@ -90,7 +90,7 @@ public void kaytetaanMaksussaPalautettuaViiteta() {
     Viitegeneraattori mockViite = mock(Viitegeneraattori.class);
 
     // määritellään viitegeneraattorin metodikutsun vastaus
-    when(mockViite.seruaava()).thenReturn(55);
+    when(mockViite.seuraava()).thenReturn(55);
 
     kauppa = new Kauppa(mockPankki, mockViite);
 
