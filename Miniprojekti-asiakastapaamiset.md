@@ -4,7 +4,7 @@
 - Kolmas asiakastapaaminen 20.4. - 24.4.
 - Loppudemo 29.4. kello 10:15 - 11:45 salissa CK112
 
-**Unohtuiko varaaminen?** Ottakaa yhteyttä dogeen irkissä.
+**Ryhmät joilla ei vielä aikaa seuraavaan asiakastapaamiseen!** Ehdottakaa sopivaa aikaa irkissä dogelle, niin katsotaan mitä voidaan asialle tehdä.
 
 ## Asiakas: Leo Leppänen (Loezi)
 Päivä|Aika|Ryhmä
