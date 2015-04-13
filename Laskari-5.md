@@ -1,4 +1,4 @@
-## Huom: ohjausta tehtävien tekoon TODO
+## Ohjausta tehtävien tekoon ke 15.4 klo 10-12 (UMT), pe 17.4 klo 12-14 (UMT) B221
 
 ### Tehtävien palautuksen deadline su 19.4. klo 23.59
 
