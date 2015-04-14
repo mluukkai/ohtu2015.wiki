@@ -55,7 +55,7 @@ Sovelluksen varsinainen toimintalogiikka on luokassa <code>Tapahtumankuuntelija<
     }
 ```
 
-Refaktoroi koodi iffittömäksi luennolla 8 esiteltyä suunnittelumallia [komento-olio](https://github.com/mluukkai/ohtu2014/blob/master/web/luento8.md#laskin-ja-komento-olio) käyttäen.
+Refaktoroi koodi iffittömäksi luennolla 8 esiteltyä suunnittelumallia [komento-olio](https://github.com/mluukkai/ohtu2015/blob/master/web/luento8.md#laskin-ja-komento-olio) käyttäen.
 
 Tässä tehtävässä ei tarvitse vielä toteuttaa undo-komennon toiminnallisuutta!
 
@@ -128,7 +128,7 @@ Riittää että ohjelma muistaa edelliseksi suoritetun komennon, eli undo-toimin
 
 ## 4. Tenniksen pisteenlaskun refaktorointi
 
-Repositorion <https://github.com/mluukkai/ohtu2014> hakemistosta __viikko6/Tennis__ löytyy ohjelma joka on tarkoitettu tenniksen [pisteenlaskentaan](https://github.com/emilybache/Tennis-Refactoring-Kata#tennis-kata).
+Repositorion <https://github.com/mluukkai/ohtu2015> hakemistosta __viikko6/Tennis__ löytyy ohjelma joka on tarkoitettu tenniksen [pisteenlaskentaan](https://github.com/emilybache/Tennis-Refactoring-Kata#tennis-kata).
 
 Pisteenlaskennan rajapinta on yksinkertainen. Metodi <code>void getScore()</code> kertoo voimassa olevan tilanteeen tennispisteenlaskennan määrittelemän tavan mukaan. Sitä mukaa kun jompi kumpi pelaajista voittaa palloja, kutsutaan metodia  <code>void wonPoint(String player)</code> jossa parametrina on pallon voittanut pelaaja.
 
@@ -282,7 +282,7 @@ Rakentajasi ei ole pakko toimia samalla tavalla.
 
 ## 7. biershopin refaktorointia, osa 1
 
-Repositorion <https://github.com/mluukkai/ohtu2014> hakemistosta *viikko3/KumpulaBiershop* löytyy olutkaupan koodi.
+Repositorion <https://github.com/mluukkai/ohtu2015> hakemistosta *viikko3/KumpulaBiershop* löytyy olutkaupan koodi.
 
 Komento <code>mvn jetty:run</code> käynnistää ohjelman localhostin porttiin 8080. Jetty:n käynnistäminen aiheuttaa muutaman ikävän virheilmoituksen, mutta ei välitetä niistä.
 
