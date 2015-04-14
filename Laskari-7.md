@@ -54,8 +54,8 @@ On taas aika perinteisen kurssipalautteen: [https://ilmo.cs.helsinki.fi/kurssit/
 
 tehtävien kirjaus:
 
-* Kirjaa tekemäsi tehtävät [tänne](http://ohtustats.herokuapp.com) 
-  * huom: tehtävien palautuksen deadline on su 4.5. klo 23.59
+* Kirjaa tekemäsi tehtävät [tänne](http://ohtustats-2015.herokuapp.com) 
+  * huom: tehtävien palautuksen deadline on su 3.5. klo 23.59
 
 palaute tehtävistä:
 
