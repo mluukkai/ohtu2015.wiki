@@ -1,4 +1,4 @@
-## Ohjausta tehtävien tekoon ke 15.4 klo 10-12 (UMT), pe 17.4 klo 12-14 (UMT) B221
+## Ohjausta tehtävien tekoon ke 15.4. klo 10-12 (UMT), pe 17.4. klo 12-14 (UMT) ja pe 17.4. klo 16-18 (doge) B221
 
 ### Tehtävien palautuksen deadline su 19.4. klo 23.59
 
