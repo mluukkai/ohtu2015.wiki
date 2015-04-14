@@ -10,7 +10,7 @@
 
 ## 1. ja 2. (kahden rastin tehtävä) KPS yksin- ja kaksinpeli
 
-* repositorion <https://github.com/mluukkai/ohtu2015> hakemistosta __viikko6/KiviPaperiSakset__ löytyy tutun pelin tietokoneversio 
+* repositorion <https://github.com/mluukkai/ohtu2015> hakemistosta __viikko7/KiviPaperiSakset__ löytyy tutun pelin tietokoneversio 
 * ohjelmassa on kolme pelimoodia: ihminen vs. ihminen, ihminen vs. yksinkertainen tekoöly ja ihminen vs. monimutkainen tekoäly
 * koodi sisältää runsaat määrät copy pastea, muutenkaan oliosuunnittelun periaatteet eivät ole vielä alkuperäisellä ohjelmoijalla olleet hallussa
 * poista koodista kaikki toisteisuus ja tee siitä rakenteellisesti luennon 8 hengessä oikeaoppinen
@@ -22,7 +22,7 @@
 
 ## 3. referaatti
 
-lue joku allaolevista artikkeleista ja tee siitä noin 0.25 sivun referaatti
+lue joku allaolevista artikkeleista ja tee siitä noin 0.5 sivun referaatti
 
 * [http://martinfowler.com/articles/designDead.html](http://martinfowler.com/articles/designDead.html)
 * Lauri Suomalaisen kandidaattityö [Ohjelmistotuotantomenetelmien kehittyminen 1950-luvulta nykypäivään](https://github.com/Fleuri/Kandi/blob/master/kandi.pdf?raw=true)
