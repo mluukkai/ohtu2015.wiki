@@ -10,7 +10,7 @@
 
 ## 1. ja 2. (kahden rastin tehtävä) KPS yksin- ja kaksinpeli
 
-* repositorion "https://github.com/mluukkai/ohtu2013":https://github.com/mluukkai/ohtu2013 hakemistosta __viikko6/KiviPaperiSakset__ löytyy tutun pelin tietokoneversio 
+* repositorion <https://github.com/mluukkai/ohtu2015> hakemistosta __viikko6/KiviPaperiSakset__ löytyy tutun pelin tietokoneversio 
 * ohjelmassa on kolme pelimoodia: ihminen vs. ihminen, ihminen vs. yksinkertainen tekoöly ja ihminen vs. monimutkainen tekoäly
 * koodi sisältää runsaat määrät copy pastea, muutenkaan oliosuunnittelun periaatteet eivät ole vielä alkuperäisellä ohjelmoijalla olleet hallussa
 * poista koodista kaikki toisteisuus ja tee siitä rakenteellisesti luennon 8 hengessä oikeaoppinen
