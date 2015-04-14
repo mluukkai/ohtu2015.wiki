@@ -37,15 +37,15 @@ Palautus samaan repositorioon mihin palautat viikon muut tehtävät
 
 ## 4. toinen artikkelireferaatti
 
-tee referaatti jostain toisesta tehtävän 12 artikkelista
+tee referaatti jostain toisesta tehtävän 3 artikkelista
 
 ## 5. kolmas artikkelireferaatti
 
-tee referaatti kolmannestakin tehtävän 12 artikkelista
+tee referaatti kolmannestakin tehtävän 3 artikkelista
 
 ## 6. neljäs artikkelireferaatti
 
-tee referaatti vielä neljännestä tehtävän 12 artikkelista
+tee referaatti vielä neljännestä tehtävän 3 artikkelista
 
 ## 7. kurssipalaute
 
