@@ -178,7 +178,6 @@ Jos haluat käyttää jotain muuta kieltä kuin Javaa, löytyy koodista ja teste
 Tehtävä on kenties hauskinta tehdä pariohjelmoiden. Itse tutustuin tehtävään kesällä 2013 Extreme Programming -konferenssissa järjestetyssä Coding Dojossa, jossa tehtävä tehtiin satunnaisesti valitun parin kanssa pariohjelmoiden.
 
 Lisää samantapaisia refaktorointitehtäviä osoitteessa [https://github.com/emilybache/Refactoring-Katas](https://github.com/emilybache/Refactoring-Katas)
-* laskin
 
 ## 5. Kyselykieli NHLStatistics-ohjelmaan
 
@@ -376,9 +375,9 @@ Ratkaise nämä ongelmat seuraavasti:
   * testien käyttöön tarkoitettu tehdas luo testeille sopivia komentoja (mm. korvaa tietokannan keskusmuista käyttävällä tallennuksella, pankin ja toimitusjärjestelmän valekomponentilla)
   * "normaali" tehdas taas luo komentoja jotka toimivat tuotantoympäristössä
 * voit hyödyntää abstraktin tehtaan periaatetta:
-  * "http://en.wikipedia.org/wiki/Abstract_factory_pattern":http://en.wikipedia.org/wiki/Abstract_factory_pattern
-  * "http://www.javapractices.com/topic/TopicAction.do?Id=128":http://www.javapractices.com/topic/TopicAction.do?Id=128
-  * "http://www.oodesign.com/abstract-factory-pattern.html":http://www.oodesign.com/abstract-factory-pattern.html
+  * <http://en.wikipedia.org/wiki/Abstract_factory_pattern>
+  * <http://www.javapractices.com/topic/TopicAction.do?Id=128>
+  * <http://www.oodesign.com/abstract-factory-pattern.html>
 
 ## tehtävien kirjaaminen palautetuksi
 
