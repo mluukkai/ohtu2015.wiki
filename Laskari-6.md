@@ -2,7 +2,7 @@
 
 ## Huom: ohjausta tehtävien tekoon TODO
 
-### Tehtävien palautuksen deadline vasta **su 26.4. klo 23.59**
+### Tehtävien palautuksen deadline **su 26.4. klo 23.59**
 
 ## palautetaan GitHubin kautta
 
@@ -381,3 +381,17 @@ Ratkaise nämä ongelmat seuraavasti:
 ** "http://en.wikipedia.org/wiki/Abstract_factory_pattern":http://en.wikipedia.org/wiki/Abstract_factory_pattern
 ** "http://www.javapractices.com/topic/TopicAction.do?Id=128":http://www.javapractices.com/topic/TopicAction.do?Id=128
 ** "http://www.oodesign.com/abstract-factory-pattern.html":http://www.oodesign.com/abstract-factory-pattern.html
+
+## tehtävien kirjaaminen palautetuksi
+
+tehtävien kirjaus:
+
+* Kirjaa tekemäsi tehtävät [tänne](http://ohtustats-2015.herokuapp.com) 
+  * huom: tehtävien palautuksen deadline on su 26.4. klo 23.59
+
+palaute tehtävistä:
+
+* Lisää viikon 1 tehtävässä 11 forkaamasi repositorion omalla nimelläsi olevaan hakemistoon tiedosto nimeltä viikko6
+* tee viime viikon tehtävän tapaan pull-request
+  * anna tehtävistä palautetta avautuvaan lomakkeeseen
+  * huom: jos teeh tehtävät alkuviikosta, voi olla, että edellistä pull-requestiasi ei ole vielä ehditty hyväksyä ja et pääse vielä tekemään uutta requestia
