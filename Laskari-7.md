@@ -1,4 +1,4 @@
-## Huom: ohjausta tehtävien tekoon to klo 15-17 ja pe klo 14-16 salissa BK107
+## **Huom!** Ei ohjausta!
 
 ### Tehtävien palautuksen deadline **su 3.5. klo 23.59**
 
