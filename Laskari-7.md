@@ -1,0 +1,65 @@
+## Huom: ohjausta tehtävien tekoon to klo 15-17 ja pe klo 14-16 salissa BK107
+
+### Tehtävien palautuksen deadline **su 3.5. klo 23.59**
+
+## palautetaan GitHubin kautta
+
+* palautusta varten tarvitaan yksityinen repositorio, jolla collaboratorina käyttäjä mluukkai
+  * kannattaa käyttää samaa repoa kuin edellisten viikkojen tehtävissä
+* palautusrepositorion nimi ilmoitetaan tehtävien lopussa olevalla palautuslomakkeella
+
+## 1. ja 2. (kahden rastin tehtävä) KPS yksin- ja kaksinpeli
+
+* repositorion "https://github.com/mluukkai/ohtu2013":https://github.com/mluukkai/ohtu2013 hakemistosta __viikko6/KiviPaperiSakset__ löytyy tutun pelin tietokoneversio 
+* ohjelmassa on kolme pelimoodia: ihminen vs. ihminen, ihminen vs. yksinkertainen tekoöly ja ihminen vs. monimutkainen tekoäly
+* koodi sisältää runsaat määrät copy pastea, muutenkaan oliosuunnittelun periaatteet eivät ole vielä alkuperäisellä ohjelmoijalla olleet hallussa
+* poista koodista kaikki toisteisuus ja tee siitä rakenteellisesti luennon 8 hengessä oikeaoppinen
+** pelaa-metodi tulee toteuttaa template-metodina
+** sopivan peliolion (kaksinpeli, helppo yksinpeli, vaikea yksinpeli) luominen tulee toteuttaa staattisen tehdasmetodin avulla
+** pääohjelmalla ei saa olla riippuvuuksia konkreettisiin pelin toteuttaviin luokkiin
+
+* jos teet tehtävän mielestäsi kaikkien tyylisääntöjen mukaan, merkkaa 2 rastia, jos ratkaisu ei ole kaikin osin tyylikäs, merkkaa yksi rasti
+
+## 3. referaatti
+
+lue joku allaolevista artikkeleista ja tee siitä noin 0.5 sivun referaatti
+
+* [http://martinfowler.com/articles/designDead.html](http://martinfowler.com/articles/designDead.html)
+* Lauri Suomalaisen kandidaattityö [Ohjelmistotuotantomenetelmien kehittyminen 1950-luvulta nykypäivään](https://github.com/Fleuri/Kandi/blob/master/kandi.pdf?raw=true)
+* Tero Huomon kandidaattityö [Ohjelmistoarkkitehtuurin sisällyttäminen ketteriin ohjelmistotuotantomenetelmiin](http://www.cs.helsinki.fi/u/tahuomo/Kandidaatin_tutkielma_Tero_Huomo.pdf) 
+* Kasper Hirvikosken kandidaattityö [Metriikat käytänteiden tukena ohjelmiston laadun arvioimisessa](https://github.com/kasperhirvikoski/kandidaatintutkielma/blob/master/tutkielma/metriikat-kaytanteiden-tukena.pdf?raw=true)
+* Kenny Heinosen kandidaattityö [Ohjelmistoala ja ryhmätyöskentely](http://www.cs.helsinki.fi/u/kennyhei/kandi.pdf)
+* [http://www.infoq.com/articles/ddd-evolving-architecture](http://www.infoq.com/articles/ddd-evolving-architecture)
+* [http://www.infoq.com/articles/internal-dsls-java](http://www.infoq.com/articles/internal-dsls-java)
+
+Palautus samaan repositorioon mihin palautat viikon muut tehtävät
+
+## 4. toinen artikkelireferaatti
+
+tee referaatti jostain toisesta tehtävän 12 artikkelista
+
+## 5. kolmas artikkelireferaatti
+
+tee referaatti kolmannestakin tehtävän 12 artikkelista
+
+## 6. neljäs artikkelireferaatti
+
+tee referaatti vielä neljännestä tehtävän 12 artikkelista
+
+## 7. kurssipalaute
+
+On taas aika perinteisen kurssipalautteen: [https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta](https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta)
+
+## tehtävien kirjaaminen palautetuksi
+
+tehtävien kirjaus:
+
+* Kirjaa tekemäsi tehtävät [tänne](http://ohtustats.herokuapp.com) 
+  * huom: tehtävien palautuksen deadline on su 4.5. klo 23.59
+
+palaute tehtävistä:
+
+* Lisää viikon 1 tehtävässä 11 forkaamasi repositorion omalla nimelläsi olevaan hakemistoon tiedosto nimeltä viikko6
+* tee viime viikon tehtävän tapaan pull-request
+  * anna tehtävistä palautetta avautuvaan lomakkeeseen
+  * huom: jos teeh tehtävät alkuviikosta, voi olla, että edellistä pull-requestiasi ei ole vielä ehditty hyväksyä ja et pääse vielä tekemään uutta requestia
