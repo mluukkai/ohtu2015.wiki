@@ -6,9 +6,8 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 h2. Ajankohtaista
 
+* tiistain 14.4. vierailuluennoijan Sampo Lehtisen [kalvot](https://github.com/mluukkai/ohtu2015/tree/master/misc/toimittajaloukot_hy.pdf)
 * "miniprojekti":https://github.com/mluukkai/ohtu2015/wiki/miniprojekti menossa
-* maanantain 13.4. luento kestää hieman normaalia kahta tuntia kauemmin
-* kurssin _viimeinen_ luento siirretty tiistaille 14.4. klo 12-14
 * aiemmin ilmoitetusta poiketen ma 20.4. siis ei ole luentoa
 * kurssin irc-kanava "#ohtu2015":http://chat.mibbit.com/?server=ircnet.eversible.com&channel=%23ohtu2015
 * Ohjausajat löydät kunkin viikon Laskari-sivulta
