@@ -113,14 +113,14 @@ Riittää että ohjelma muistaa edelliseksi suoritetun komennon, eli undo-toimin
 *HUOM* tässä ja osassa muissakin viikon tehtävissä oli aluksi vahingossa puutteellinen __pom.xml__-tiedosto (build-pluginia ei oltu määritelty). Varmista, että tiedosto on kunnossa ennen kuin teet tehtävää!
 
 * repositorion <https://github.com/mluukkai/ohtu2015> hakemistosta __laskari6/IntJoukkoSovellus__ aloittelevan ohjelmoijan ratkaisu syksyn 2011 Ohjelmoinnin Jatkokurssin viikon 2 tehtävään 3 (ks. [http://www.cs.helsinki.fi/u/wikla/ohjelmointi/jatko/s2011/harjoitukset/2/](http://www.cs.helsinki.fi/u/wikla/ohjelmointi/jatko/s2011/harjoitukset/2/))
-** ratkaisussa joukko-operaatiot on toteutettu suoraan luokkaan IntJoukko staattisina metodeina
+  * ratkaisussa joukko-operaatiot on toteutettu suoraan luokkaan IntJoukko staattisina metodeina
 * koodi jättää hieman toivomisen varaa ylläpidettävyyden suhteen
 * refaktoroi luokan IntJoukko koodi mahdollisimman siistiksi
   * copypaste pois
   * muuttujille selkeät nimet
   * ei pitkiä (yli 8 rivisiä) metodeja
 * koodissa on refaktorointia helpottamaan joukko yksikkötestejä
-** kirjoita testejä tarpeen vaatiessa lisää, ne eivät ole välttämättä 100% kattavat
+  * kirjoita testejä tarpeen vaatiessa lisää, ne eivät ole välttämättä 100% kattavat
 
 *HUOM* refaktoroi mahdollisimman pienin askelin ja pidä koodi koko ajan toimivana. Aja testit aina jokaisen refaktorointiaskeleen jälkeen! Järkevä refaktorointiaskeleen koko pieni muutos yhteen metodiin.
 
@@ -370,15 +370,15 @@ Huomioita biershopista edellisen jäljiltä:
 Ratkaise nämä ongelmat seuraavasti:
 
 * siirry singletonin käytöstä dependency injektioon, eli
-** älä hae luokkien Varasto, Pankki, Toimitusjärjestelmä ja TuoteDAO instansseja getInstance-metodilla luokkia käytettäessä
-** vaan oleta, että luokkien käyttäjille on annettu niiden instanssi konstruktoriparametrina
+  * älä hae luokkien Varasto, Pankki, Toimitusjärjestelmä ja TuoteDAO instansseja getInstance-metodilla luokkia käytettäessä
+  * vaan oleta, että luokkien käyttäjille on annettu niiden instanssi konstruktoriparametrina
 * tee Komentotehtaasta kaksi versiota, toinen Servlettien käyttöön ja toinen testien käyttöön
-** testien käyttöön tarkoitettu tehdas luo testeille sopivia komentoja (mm. korvaa tietokannan keskusmuista käyttävällä tallennuksella, pankin ja toimitusjärjestelmän valekomponentilla)
-** "normaali" tehdas taas luo komentoja jotka toimivat tuotantoympäristössä
+  * testien käyttöön tarkoitettu tehdas luo testeille sopivia komentoja (mm. korvaa tietokannan keskusmuista käyttävällä tallennuksella, pankin ja toimitusjärjestelmän valekomponentilla)
+  * "normaali" tehdas taas luo komentoja jotka toimivat tuotantoympäristössä
 * voit hyödyntää abstraktin tehtaan periaatetta:
-** "http://en.wikipedia.org/wiki/Abstract_factory_pattern":http://en.wikipedia.org/wiki/Abstract_factory_pattern
-** "http://www.javapractices.com/topic/TopicAction.do?Id=128":http://www.javapractices.com/topic/TopicAction.do?Id=128
-** "http://www.oodesign.com/abstract-factory-pattern.html":http://www.oodesign.com/abstract-factory-pattern.html
+  * "http://en.wikipedia.org/wiki/Abstract_factory_pattern":http://en.wikipedia.org/wiki/Abstract_factory_pattern
+  * "http://www.javapractices.com/topic/TopicAction.do?Id=128":http://www.javapractices.com/topic/TopicAction.do?Id=128
+  * "http://www.oodesign.com/abstract-factory-pattern.html":http://www.oodesign.com/abstract-factory-pattern.html
 
 ## tehtävien kirjaaminen palautetuksi
 
