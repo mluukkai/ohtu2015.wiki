@@ -1,5 +1,3 @@
-# Laskari 6
-
 ## Huom: ohjausta tehtävien tekoon TODO
 
 ### Tehtävien palautuksen deadline **su 26.4. klo 23.59**
