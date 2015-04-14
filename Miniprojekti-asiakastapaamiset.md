@@ -1,7 +1,7 @@
 # Loput asiakastapaamiset
 
-- Toinen asiakastapaaminen 13.4. - 17.4.
-- Kolmas asiakastapaaminen 20.4. - 24.4.
+- Toinen asiakastapaaminen 13.4. - 17.4. (B215)
+- Kolmas asiakastapaaminen 20.4. - 24.4. (B215)
 - Loppudemo 29.4. kello 10:15 - 11:45 salissa CK112
 
 **Ryhmät joilla ei vielä aikaa seuraavaan asiakastapaamiseen!** Ehdottakaa sopivaa aikaa irkissä dogelle, niin katsotaan mitä voidaan asialle tehdä.
