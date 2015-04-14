@@ -22,7 +22,7 @@
 
 ## 3. referaatti
 
-lue joku allaolevista artikkeleista ja tee siitä noin 0.5 sivun referaatti
+lue joku allaolevista artikkeleista ja tee siitä noin 0.25 sivun referaatti
 
 * [http://martinfowler.com/articles/designDead.html](http://martinfowler.com/articles/designDead.html)
 * Lauri Suomalaisen kandidaattityö [Ohjelmistotuotantomenetelmien kehittyminen 1950-luvulta nykypäivään](https://github.com/Fleuri/Kandi/blob/master/kandi.pdf?raw=true)
