@@ -39,17 +39,37 @@ Palautus samaan repositorioon mihin palautat viikon muut tehtävät
 
 tee referaatti jostain toisesta tehtävän 3 artikkelista
 
-## 5. kolmas artikkelireferaatti
+## 5. kurssipalaute
+
+On taas aika perinteisen kurssipalautteen: [https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta](https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta)
+
+## bonustehtävät
+
+*Viikon maksimi on 5, mutta tekemällä seuraavia voit paikata edellisten viikkojen tekemättömiä rasteja tai tämän viikon aiempia tehtäviä*
+
+## 6. kolmas artikkelireferaatti
 
 tee referaatti kolmannestakin tehtävän 3 artikkelista
 
-## 6. neljäs artikkelireferaatti
+## 7. neljäs artikkelireferaatti
 
 tee referaatti vielä neljännestä tehtävän 3 artikkelista
 
-## 7. kurssipalaute
+## 8. viides artikkelireferaatti
 
-On taas aika perinteisen kurssipalautteen: [https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta](https://ilmo.cs.helsinki.fi/kurssit/servlet/Valinta)
+tee referaatti viidennestä tehtävän 3 artikkelista
+
+## 9. kuudes artikkelireferaatti
+
+tee referaatti vielä kuudennesta tehtävän 3 artikkelista
+
+## 10. seitsemäs artikkelireferaatti
+
+tee referaatti seitsemännestä tehtävän 3 artikkelista
+
+## 11. kahdeksas artikkelireferaatti
+
+tee referaatti vielä kahdeksannesta tehtävän 3 artikkelista
 
 ## tehtävien kirjaaminen palautetuksi
 
