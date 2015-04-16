@@ -18,7 +18,7 @@ Tiistaina|10:30 - 10:45| B215 | Superryhmä
 ## Asiakas: Joni Salmi (doge)
 Päivä|Aika|Ryhmä
 -----|:---|:----
-Maanantaina|16:45 - 17:00|Anon potato
+Maanantaina|16:45 - 17:00|unknownpotato
 Maanantaina|17:00 - 17:15|Diplodocus
 Maanantaina|17:15 - 17:30|Deadline
 Maanantaina|17:30 - 17:45|Cyborg Ducks
