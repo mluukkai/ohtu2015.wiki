@@ -6,14 +6,16 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 h2. Ajankohtaista
 
+* kurssikoe tiistaina 5.5. klo 16.00, ohjeita kokeeseen luennon 10 "kalvoilla":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento10.pdf?raw=true
+** kokeessa on sallittua olla mukana käsin, itse kirjoitettu A4:n (molemmat puolet) kokoinen lunttilappu
 * versionhallintaopintopiste
 ** Jos olet tehnyt kurssin kaikki git-tehtävät, tulet saamaan kurssisuorituksen myös Versionhallinta-kurssista (1 op).
 ** Jos git-tehtäviä on jäänyt tekemättä saat opintopisteen tekemällä kaikki loput git-tehtävät 30.5. klo 23.59 mennessä.
-**Ilmoita halukkuutesi versionhallintaopintopisteeseen 8.5. mennessä "tänne":https://ohtustats-2015.herokuapp.com/versionhallinta
+** Ilmoita halukkuutesi versionhallintaopintopisteeseen 8.5. mennessä "tänne":https://ohtustats-2015.herokuapp.com/versionhallinta
+
 * tiistain 14.4. vierailuluennoijan Sampo Lehtisen "kalvot":https://github.com/mluukkai/ohtu2015/blob/master/misc/toimittajaloukut_hy.pdf
 ** lisää aihepiiristä Sampon "gradusta":https://helda.helsinki.fi/bitstream/handle/10138/144249/gradu.pdf?sequence=1
 * "miniprojekti":https://github.com/mluukkai/ohtu2015/wiki/miniprojekti menossa
-* aiemmin ilmoitetusta poiketen ma 20.4. siis ei ole luentoa
 * kurssin irc-kanava "#ohtu2015":http://chat.mibbit.com/?server=ircnet.eversible.com&channel=%23ohtu2015
 * Ohjausajat löydät kunkin viikon Laskari-sivulta
 
