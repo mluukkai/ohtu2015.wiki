@@ -1,4 +1,4 @@
-## Huom: ohjausta tehtävien tekoon TODO
+## Ohjausta to 12-14 & pe 14-16 (Pihla) 
 
 ### Tehtävien palautuksen deadline **su 26.4. klo 23.59**
 
