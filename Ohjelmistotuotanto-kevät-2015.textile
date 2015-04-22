@@ -8,7 +8,7 @@ h2. Ajankohtaista
 
 * kurssikoe tiistaina 5.5. klo 16.00, ohjeita kokeeseen luennon 10 "kalvoilla":https://github.com/mluukkai/ohtu2015/blob/master/kalvot/luento10.pdf?raw=true
 ** kokeessa on sallittua olla mukana käsin, itse kirjoitettu A4:n (molemmat puolet) kokoinen lunttilappu
-* Kurssilla on laskaritehtäviä yhteensä 60 (+ viikon 7 bonustehtävät), joista 17 on git-tehtäviä.
+* kurssilla on laskaritehtäviä yhteensä 60 (+ viikon 7 bonustehtävät), joista 17 on git-tehtäviä.
 Lisäopintopisteeseen vaaditaan 39 ei-git-tehtävää
 53 tehtyä tehtävää tuo 10 kurssipistettä, 48 tehtävää 9 pistettä, …, ja 8 tehtävää yhden kurssipisteen
 * versionhallintaopintopiste
