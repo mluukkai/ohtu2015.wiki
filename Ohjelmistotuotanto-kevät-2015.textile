@@ -6,6 +6,10 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 h2. Ajankohtaista
 
+* versionhallintaopintopiste
+** Jos olet tehnyt kurssin kaikki git-tehtävät, tulet saamaan kurssisuorituksen myös Versionhallinta-kurssista (1 op).
+**Jos git-tehtäviä on jäänyt tekemättä saat opintopisteen tekemällä kaikki loput git-tehtävät 30.5. klo 23.59 mennessä.
+**Ilmoita halukkuutesi versionhallintaopintopisteeseen 8.5. mennessä "tänne":https://ohtustats-2015.herokuapp.com/versionhallinta
 * tiistain 14.4. vierailuluennoijan Sampo Lehtisen "kalvot":https://github.com/mluukkai/ohtu2015/blob/master/misc/toimittajaloukut_hy.pdf
 ** lisää aihepiiristä Sampon "gradusta":https://helda.helsinki.fi/bitstream/handle/10138/144249/gradu.pdf?sequence=1
 * "miniprojekti":https://github.com/mluukkai/ohtu2015/wiki/miniprojekti menossa
