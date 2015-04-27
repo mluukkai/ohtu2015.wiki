@@ -257,6 +257,7 @@ taustamateriaalia
 * "http://www.codinghorror.com/blog/2006/05/code-smells.html":http://www.codinghorror.com/blog/2006/05/code-smells.html
 * "http://sourcemaking.com/refactoring":http://sourcemaking.com/refactoring
 * "Survey on agile and lean usage in Finnish software industry":http://dl.acm.org/citation.cfm?id=2372251.2372275&coll=DL&dl=GUIDE
+
 h3. Laskarit 5
 
 * "tehtävät":Laskari-5
