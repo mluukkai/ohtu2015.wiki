@@ -277,9 +277,9 @@ h2. Viikko 7
 
 *viikolla ei luentoja*
 
-h3. Laskarit 6
+h3. Laskarit 7
 
-* "tehtävät":Laskari-6
+* "tehtävät":Laskari-7
 
 h3. miniprojekti, loppudemot
 
