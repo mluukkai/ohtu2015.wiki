@@ -277,6 +277,10 @@ h2. Viikko 7
 
 *viikolla ei luentoja*
 
+h3. Laskarit 6
+
+* "tehtävät":Laskari-6
+
 h3. miniprojekti, loppudemot
 
 * miniprojektin kolmannen sprintin demot 29.4. kello 10:15 - 11:45 salissa CK112
