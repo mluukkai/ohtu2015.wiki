@@ -24,3 +24,9 @@ Scrum-guidessa menetelmän kehittäjät toteavat, että menetelmän taustalla on
 
 * Scrumin tehtävän kannalta relevanttien elementtien mainitseminen ja merkityksen selittäminen 3p
 * Asioiden perusteltu jaoittelu teemojen suhteen 1p
+
+## tehtävä 2: 
+
+## tehtävä 3:
+
+## tehtävä 4:  
