@@ -4,18 +4,18 @@ Scrum-guidessa menetelmän kehittäjät toteavat, että menetelmän taustalla on
 
 
 ### Läpinäkyvyys
-* product backlog kertoo toteutettavat vaatimukset, niiden tärkeysjärjestyksen ja työmääräarviot ja tuotteen valmistumisen asteen
-* definition of done määrittelee tuotteen halutun laatutason
-* sprintin suunnittelussa product owner  selvittää toteutettavien asioiden tarkat vaatimukset kehitystiimille
-* sprint backlog kertoo sprinttiin valittujen vaatimusten tilanteen: mitä ollaan tekemässä, valmistumisen aste,  kuka tekee mitäkin etc.
-* päiväpalaverit tuovat jatkuvan läpinäkyvyyden se suhteen miten sprintti etenee, mitä kukakin tekee, onko kehityksessä ongelmia
-* sprintin katselmointi mahdollistaa product ownerille ja muille sidosryhmille projektin etenemisen seuraamisen
+* _product backlog_ kertoo toteutettavat vaatimukset, niiden tärkeysjärjestyksen ja työmääräarviot ja tuotteen valmistumisen asteen
+* _definition of done_ määrittelee tuotteen halutun laatutason
+* _sprintin suunnittelussa_ product owner  selvittää toteutettavien asioiden tarkat vaatimukset kehitystiimille
+* _sprint backlog_ kertoo sprinttiin valittujen vaatimusten tilanteen: mitä ollaan tekemässä, valmistumisen aste,  kuka tekee mitäkin etc.
+* päivittäiset _daily scrum -palaverit_ tuovat jatkuvan läpinäkyvyyden se suhteen miten sprintti etenee, mitä kukakin tekee, onko kehityksessä ongelmia
+* _sprintin katselmointi_ mahdollistaa product ownerille ja muille sidosryhmille projektin etenemisen seuraamisen
 
 ### Läpinäkyyys mahdollistaa _tarkkailtavuuden_
 * sprint backlog ja päiväpalaverit: kehittäjätiimi ja scrum master
 * product backlog ja sprintin katselmointi: product owner ja sidosrymät
 
 ### Sopeuttaminen
-* sprintin päättävässä retrospektiivissa kehittäjätiimi tarkastelee omia toimintatapojaan, ja korjaa havaittuja epäkohtia
+* sprintin päättävässä _retrospektiivissa_ kehittäjätiimi tarkastelee omia toimintatapojaan, ja korjaa havaittuja epäkohtia
 * Scrum master auttaa kehittäjätiimiä ja product owneria poistaen tuotannon esteitä
-* Produc baclogin luonne (DEEP) ja sprintittäisyys mahdollistaa product ownerille projektin suunnan muokkaamisen
+* Produc baclogin luonne (DEEP) ja sprinttien tarjoama kehitystyön jaksottuminen mahdollistavat product ownerille projektin suunnan muokkaamisen
