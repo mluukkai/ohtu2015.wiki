@@ -19,3 +19,8 @@ Scrum-guidessa menetelmän kehittäjät toteavat, että menetelmän taustalla on
 * sprintin päättävässä _retrospektiivissa_ kehittäjätiimi tarkastelee omia toimintatapojaan, ja korjaa havaittuja epäkohtia
 * Scrum master auttaa kehittäjätiimiä ja product owneria poistaen tuotannon esteitä
 * Produc baclogin luonne (DEEP) ja sprinttien tarjoama kehitystyön jaksottuminen mahdollistavat product ownerille projektin suunnan muokkaamisen
+
+### pisteytys
+
+* Scrumin tehtävän kannalta relevanttien elementtien mainitseminen ja merkityksen selittäminen 3p
+* Asioiden perusteltu jaoittelu teemojen suhteen 1p
