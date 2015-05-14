@@ -29,4 +29,18 @@ Scrum-guidessa menetelmän kehittäjät toteavat, että menetelmän taustalla on
 
 ## tehtävä 3:
 
-## tehtävä 4:  
+## tehtävä 4 (korjasi Loezi):
+
+Jokaisesta kohdasta 0, ½ tai 1p. Täysiin pisteisiin riittivät erittäin lyhyetkin vastaukset.
+
+a) **Definition of done** on eksplisiittisesti kirjattu listaus asioista jotka vaatimuksen täytyy toteuttaa ennen kuin sen voidaan katsoa olevan valmis.
+
+b) **Arkkitehtuurimalli** on hyväksi havaittu ja dokumentoitu malli toteuttaa ohjelmiston arkkitehtuuri erittäin yleisellä ja abstraktilla tasolla.
+
+c) **Inkrementaalinen arkkitehtuuri** on toimintatapa jossa ohjelmiston arkkitehtuuria ei lyödä lukkoon projektin alussa, vaan sen annetaan kasvaa ja muuttua projektin edetessä jopa jo toteutettujen komponenttien osalta.
+
+d) **Suunnittelumalli** on dokumentoitu ja hyväksi todettu ratkaisumalli johonkin yleiseen ohjelmointiongelmaan.
+
+e) **Minimal viable product** on ohjelmiston versio joka sisältää vain kriittisimmät ydintoiminnallisuudet jotka vaaditaan (rajoitetuun) tuotantoon siirtämiseen.
+
+f) **Tekninen velka** on metafora joka kuvaa ohjelmiston kehityksessä tehdyistä "helpoista" ratkaisuista myöhemmin seuraavaa refaktorointitarvetta: "Vähemmän koodausta nyt, enemmän myöhemmin".
