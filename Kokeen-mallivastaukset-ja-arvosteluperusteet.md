@@ -43,4 +43,4 @@ d) **Suunnittelumalli** on dokumentoitu ja hyväksi todettu ratkaisumalli johonk
 
 e) **Minimal viable product** on ohjelmiston versio joka sisältää vain kriittisimmät ydintoiminnallisuudet jotka vaaditaan (rajoitetuun) tuotantoon siirtämiseen.
 
-f) **Tekninen velka** on metafora joka kuvaa ohjelmiston kehityksessä tehdyistä "helpoista" ratkaisuista myöhemmin seuraavaa refaktorointitarvetta: "Vähemmän koodausta nyt, enemmän myöhemmin".
+f) **Tekninen velka** on metafora joka kuvaa ohjelmiston kehityksessä tehdyistä ratkaisuista myöhemmin seuraavaa refaktorointitarvetta: "muuten helppo feature on vaikea vanhan koodikannan takia".
