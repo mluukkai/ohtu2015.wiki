@@ -1,4 +1,4 @@
-## tehtävä 1: (korjasi mluukkai) 
+## Tehtävä 1: (korjasi mluukkai) 
 
 Scrum-guidessa menetelmän kehittäjät toteavat, että menetelmän taustalla on kolme peruspilaria: läpinäkyvyys (engl. transparency), tarkkailu (engl. inspection) ja sopeuttaminen (engl. adaptation). Kerro miten Scrum eri osaalueittensa kautta ilmentää näitä kolmea peruspilaria.
 
@@ -25,11 +25,11 @@ Scrum-guidessa menetelmän kehittäjät toteavat, että menetelmän taustalla on
 * Scrumin tehtävän kannalta relevanttien elementtien mainitseminen ja merkityksen selittäminen 3p
 * Asioiden perusteltu jaoittelu teemojen suhteen 1p
 
-## tehtävä 2: 
+## Tehtävä 2: 
 
-## tehtävä 3:
+## Tehtävä 3:
 
-## tehtävä 4 (korjasi Loezi):
+## Tehtävä 4 (korjasi Loezi):
 
 Jokaisesta kohdasta 0, ½ tai 1p. Täysiin pisteisiin riittivät erittäin lyhyetkin vastaukset.
 
