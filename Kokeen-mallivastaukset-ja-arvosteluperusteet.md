@@ -27,7 +27,9 @@ Scrum-guidessa menetelmän kehittäjät toteavat, että menetelmän taustalla on
 
 ## Tehtävä 2: 
 
-## Tehtävä 3:
+## Tehtävä 3 (korjasi Vaakapallo):
+
+Jokaisesta oikein selitetystä termistä 1/3 piste (15 termiä). Viimeinen piste tuli mietitystä etenemisestä termistä toiseen ja niiden koostamisesta fiksuiksi kokonaisuuksiksi.
 
 ## Tehtävä 4 (korjasi Loezi):
 
