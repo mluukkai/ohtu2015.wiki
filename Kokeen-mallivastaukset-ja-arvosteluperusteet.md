@@ -25,7 +25,45 @@ Scrum-guidessa menetelmän kehittäjät toteavat, että menetelmän taustalla on
 * Scrumin tehtävän kannalta relevanttien elementtien mainitseminen ja merkityksen selittäminen 3p
 * Asioiden perusteltu jaoittelu teemojen suhteen 1p
 
-## Tehtävä 2: 
+## Tehtävä 2 (korjasi doge):
+
+### Mikä on User story?
+
+Ketterän vaatimusmäärittelyn tärkein työväline. User Storyt kuvaavat loppukäyttäjän kannalta arvokkaita toiminnallisuuksia. User story on karkean tason tekstuaalinen kuvaus ja lupaus/muistutus siitä, että toiminnallisuuden vaatimukset on selvitettävä asiakkaan kanssa. Kun User story päätetään toteuttaa, on pakko selvittää tyhjentävästi, mitkä ovat Storyn kirjaamaan toiminnon vaatimukset. Story on lupaus kommunikoinnista asiakkaan kanssa vaatimuksen selvittämiseksi. User storyyn kuuluu testit/vaatimukset, jotka määrittävät milloin User story on toteutettu.
+
+1p selitetty: vaatimusten määrittelyyn tarkoitettu, asiakkaalle arvoa tuottava ominaisuus, asiakkaan kielellä speksattu, hyväksymiskriteerit Noin -0,25p per puuttuva kohta.
+
+### Minkälainen on hyvä User Story?
+
+INVEST:in mukaisesti:
+
+**Independent**: User storyjen pitäisi olla toisistaan mahdollisimman riippumattomia.
+**Negotiable**: Hyvä User story ei ole tyhjentävästi kirjoitettu vaatimusmäärittely vaan lupaus siitä, että asiakas ja toteutustiimi sopivat User storyn toiminnallisuuden sisällön ennen toteutusvaihetta.
+**Valuable**: User story kuvaa loppukäyttäjän kannalta arvoa tuottavaa toiminnalisuutta.
+**Estimable**: User storyn toteuttamisen vaativa työmäärä pitää olla arvioitavissa kohtuullisella tasolla.
+**Small**: Työmäärän arviointi onnistuu paremmin jos User storyt ovat riittävän pieniä. User storyä pidetään yleensä liian isona jos se ei ole toteutettavissa noin viikon työpanoksella.
+**Testable**: User storyjen pitää olla sellaisia että niille on mahdollista tehdä testit, joiden avulla voi yksikäsitteisesti kertoa onko Story toteutettu hyväksyttävästi.
+
+1p jos pääosin selittänyt hyvän User storyn ominaisuudet, vähintään arvo, koko, riippumattomuus ja testattavuus. Noin -0,25p per oleellinen puuttuva kohta.
+
+### Mikä on Product backlog?
+
+Product backlog on priorisoitu lista asiakkaan tuotteelle asettamista vaatimuksista eli toivotuista ominaisuuksista ja toiminnoista. Hyvänä käytänteenä pidetään sitä, että backlogissa olevat vaatimukset ovat asiakkaan tasolla olevia mielekkäitä toiminnallisuuksia. (1p)
+
+Usein on tarkoituksena myös estimoida eli arvioida backlogissa olevien vaatimusten toteuttamisen vaatima työmäärä. Tämän takia kärjessä olevat vaatimukset on yleensä kirjattu tarkemmin kuin backlogin häntäpään vaatimukset.
+
+Vastaukseksi ei riittänyt, että Product backlog koostuu User Storyistä.
+
+### Millainen on hyvä Product backlog?
+
+DEEP
+
+**Detailed appropriately** eli sopivan detaljoitu: suuremmalla prioriteetilla olevat User storyt ovat suhteellisen pieniksi jaettuja ja yleisesti tarkemmin estimoituja ja kuvailtuja.
+**Estimated**: User Storyihin kuluva aika on estimoitu suhteellisella tasolla esim. Story pointtien tai ideaalipäivien avulla.
+**Emergent**: Backlogin sisältö muuttuu ja kehittyy jatkuvasti. Sen sisältö tarkentuu ja vaatimuksia lisätään tai poistetaan asiakkaan ja käyttäjien palautteen perusteella.
+**Prioritized**: Backlog on priorisoitu. Tärkeimmät vaatimukset ovat kärjessä ja ne valitaan toteutettavaksi ensimmäisinä.
+
+1p, jos pääosin selitetty kaikki kohdat. 0,5p 2-3 oikein. 0p 0-1 oikein. 
 
 ## Tehtävä 3 (korjasi Vaakapallo):
 
