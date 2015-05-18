@@ -37,12 +37,12 @@ Ketterän vaatimusmäärittelyn tärkein työväline. User Storyt kuvaavat loppu
 
 INVEST:in mukaisesti:
 
-**Independent**: User storyjen pitäisi olla toisistaan mahdollisimman riippumattomia.
-**Negotiable**: Hyvä User story ei ole tyhjentävästi kirjoitettu vaatimusmäärittely vaan lupaus siitä, että asiakas ja toteutustiimi sopivat User storyn toiminnallisuuden sisällön ennen toteutusvaihetta.
-**Valuable**: User story kuvaa loppukäyttäjän kannalta arvoa tuottavaa toiminnalisuutta.
-**Estimable**: User storyn toteuttamisen vaativa työmäärä pitää olla arvioitavissa kohtuullisella tasolla.
-**Small**: Työmäärän arviointi onnistuu paremmin jos User storyt ovat riittävän pieniä. User storyä pidetään yleensä liian isona jos se ei ole toteutettavissa noin viikon työpanoksella.
-**Testable**: User storyjen pitää olla sellaisia että niille on mahdollista tehdä testit, joiden avulla voi yksikäsitteisesti kertoa onko Story toteutettu hyväksyttävästi.
+- **Independent**: User storyjen pitäisi olla toisistaan mahdollisimman riippumattomia.
+- **Negotiable**: Hyvä User story ei ole tyhjentävästi kirjoitettu vaatimusmäärittely vaan lupaus siitä, että asiakas ja toteutustiimi sopivat User storyn toiminnallisuuden sisällön ennen toteutusvaihetta.
+- **Valuable**: User story kuvaa loppukäyttäjän kannalta arvoa tuottavaa toiminnalisuutta.
+- **Estimable**: User storyn toteuttamisen vaativa työmäärä pitää olla arvioitavissa kohtuullisella tasolla.
+- **Small**: Työmäärän arviointi onnistuu paremmin jos User storyt ovat riittävän pieniä. User storyä pidetään yleensä liian isona jos se ei ole toteutettavissa noin viikon työpanoksella.
+- **Testable**: User storyjen pitää olla sellaisia että niille on mahdollista tehdä testit, joiden avulla voi yksikäsitteisesti kertoa onko Story toteutettu hyväksyttävästi.
 
 1p jos pääosin selittänyt hyvän User storyn ominaisuudet, vähintään arvo, koko, riippumattomuus ja testattavuus. Noin -0,25p per oleellinen puuttuva kohta.
 
@@ -58,10 +58,10 @@ Vastaukseksi ei riittänyt, että Product backlog koostuu User Storyistä.
 
 DEEP
 
-**Detailed appropriately** eli sopivan detaljoitu: suuremmalla prioriteetilla olevat User storyt ovat suhteellisen pieniksi jaettuja ja yleisesti tarkemmin estimoituja ja kuvailtuja.
-**Estimated**: User Storyihin kuluva aika on estimoitu suhteellisella tasolla esim. Story pointtien tai ideaalipäivien avulla.
-**Emergent**: Backlogin sisältö muuttuu ja kehittyy jatkuvasti. Sen sisältö tarkentuu ja vaatimuksia lisätään tai poistetaan asiakkaan ja käyttäjien palautteen perusteella.
-**Prioritized**: Backlog on priorisoitu. Tärkeimmät vaatimukset ovat kärjessä ja ne valitaan toteutettavaksi ensimmäisinä.
+- **Detailed appropriately** eli sopivan detaljoitu: suuremmalla prioriteetilla olevat User storyt ovat suhteellisen pieniksi jaettuja ja yleisesti tarkemmin estimoituja ja kuvailtuja.
+- **Estimated**: User Storyihin kuluva aika on estimoitu suhteellisella tasolla esim. Story pointtien tai ideaalipäivien avulla.
+- **Emergent**: Backlogin sisältö muuttuu ja kehittyy jatkuvasti. Sen sisältö tarkentuu ja vaatimuksia lisätään tai poistetaan asiakkaan ja käyttäjien palautteen perusteella.
+- **Prioritized**: Backlog on priorisoitu. Tärkeimmät vaatimukset ovat kärjessä ja ne valitaan toteutettavaksi ensimmäisinä.
 
 1p, jos pääosin selitetty kaikki kohdat. 0,5p 2-3 oikein. 0p 0-1 oikein. 
 
