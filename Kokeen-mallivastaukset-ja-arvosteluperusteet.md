@@ -1,4 +1,4 @@
-## Tehtävä 1: (korjasi mluukkai) 
+## Tehtävä 1: (korjasi mluukkai, mluukkai@cs.helsinki.fi) 
 
 Scrum-guidessa menetelmän kehittäjät toteavat, että menetelmän taustalla on kolme peruspilaria: läpinäkyvyys (engl. transparency), tarkkailu (engl. inspection) ja sopeuttaminen (engl. adaptation). Kerro miten Scrum eri osaalueittensa kautta ilmentää näitä kolmea peruspilaria.
 
@@ -25,7 +25,7 @@ Scrum-guidessa menetelmän kehittäjät toteavat, että menetelmän taustalla on
 * Scrumin tehtävän kannalta relevanttien elementtien mainitseminen ja merkityksen selittäminen 3p
 * Asioiden perusteltu jaoittelu teemojen suhteen 1p
 
-## Tehtävä 2 (korjasi doge):
+## Tehtävä 2 (korjasi doge, josalmi@cs.helsinki.fi):
 
 ### Mikä on User story?
 
@@ -65,11 +65,11 @@ DEEP
 
 1p, jos pääosin selitetty kaikki kohdat. 0,5p 2-3 oikein. 0p 0-1 oikein. 
 
-## Tehtävä 3 (korjasi Vaakapallo):
+## Tehtävä 3 (korjasi Vaakapallo, lassi.vapaakallio@helsinki.fi):
 
 Jokaisesta oikein selitetystä termistä 1/3 piste (15 termiä). Viimeinen piste tuli mietitystä etenemisestä termistä toiseen ja niiden koostamisesta fiksuiksi kokonaisuuksiksi.
 
-## Tehtävä 4 (korjasi Loezi):
+## Tehtävä 4 (korjasi Loezi, leo.leppanen@helsinki.fi):
 
 Jokaisesta kohdasta 0, ½ tai 1p. Täysiin pisteisiin riittivät erittäin lyhyetkin vastaukset.
 
