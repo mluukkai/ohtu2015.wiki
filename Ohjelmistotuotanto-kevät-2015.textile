@@ -6,8 +6,9 @@ Kurssilla sisältää luentoja 4 tuntia viikossa, viikottaiset harjoitustehtäv�
 
 h2. Ajankohtaista
 
-* koe on korjattu, pisteet "täällä":https://github.com/mluukkai/ohtu2015/blob/master/web/1234.pdf kurssin arvostelu valmistuu lähipäivinä
+* "kurssin tulokset":https://github.com/mluukkai/ohtu2015/blob/master/web/tulos.pdf
 ** "mallivastauksia ja arvosteluperusteita":https://github.com/mluukkai/ohtu2015/wiki/Kokeen-mallivastaukset-ja-arvosteluperusteet
+** jos olet kiinnostunut tehtäviesi arvostelusta, ota suoraan yhteyttä kunkin tehtävän tarkastajaan (ks. arvosteluperusteet)
 * kurssilla on laskaritehtäviä yhteensä 60 (+ viikon 7 bonustehtävät), joista 17 on git-tehtäviä.
 ** Lisäopintopisteeseen vaaditaan 40 ei-git-tehtävää
 ** 53 tehtyä tehtävää tuo 10 kurssipistettä, 48 tehtävää 9 pistettä, …, ja 8 tehtävää yhden kurssipisteen
