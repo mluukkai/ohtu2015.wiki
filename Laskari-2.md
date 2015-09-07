@@ -1,7 +1,3 @@
-## Huom: ohjausta tehtävien tekoon ma klo 18-20 (doge), ke 10-12 (Pihla UMT) ja pe klo 12-14 (Pihla UMT) sekä 16-18 (doge) salissa B221
-
-### Tehtävien palautuksen deadline su 22.3. klo 23.59
-
 ## palautetaan GitHubin kautta
 
 * tehtävät 4 ja 5 tehdään paikalliseen repositorioon, eli ne eivät näy palautuksessa mitenkään
@@ -277,8 +273,8 @@ Kannattanee edetä tehtävässä pienin askelin siirtäen yksi luokka kerrallaan
 
 tehtävien kirjaus:
 
-* Kirjaa tekemäsi tehtävät [tänne](http://ohtustats-2015.herokuapp.com) 
-  * huom: tehtävien palautuksen deadline on su 22.3. klo 23.59
+* Kirjaa tekemäsi tehtävät [tänne](https://ohtustats-s2015.herokuapp.com/) 
+  * huom: tehtävien palautuksen deadline on ma 14.9. klo 23.59
 
 palaute tehtävistä:
 
