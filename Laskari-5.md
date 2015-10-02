@@ -301,7 +301,7 @@ Hae repositorion [https://github.com/mluukkai/ohtu2015](https://github.com/mluuk
 
 Tehdään ohjelma jonka avulla voit lukea kurssilla palauttamiesi tehtävien statistiikan osoitteesta [http://ohtustats-2015.herokuapp.com/](http://ohtustats-2015.herokuapp.com/)
 
-Omat palautukset palauttava sivu on __http://ohtustats-2015.herokuapp.com/students/012345678/submissions__, missä __012345678__ siis opiskelijanumerosi. Palvelin palauttaa tietosi [json-muodossa](http://en.wikipedia.org/wiki/JSON)
+Omat palautukset palauttava sivu on __http://ohtustats-2015.herokuapp.com/students/012345678/submissions__, missä vaihda __012345678__ omaksi opiskelijanumeroksesi. Palvelin palauttaa tietosi [json-muodossa](http://en.wikipedia.org/wiki/JSON)
 
 Tavoitteena on tehdä ohjelma, joka ottaa komentoriviparametrina opiskelijanumeron ja tulostaa palautettujen tehtävien statistiikan ihmisystävällisessä muodossa.
 
