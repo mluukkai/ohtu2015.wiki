@@ -33,7 +33,7 @@ Koodihajuista mainittakoon ainakin seuraavat:
 
 ## 7 ja 8
 
-Eriytetään Henkilöltä vastuu palkkaan ja työtunteihin liittyvistä asioista omaan luokkaansa <code>Palkkaus</code>. 
+Eriytetään Henkilöltä vastuu palkkaan ja työtunteihin liittyvistä asioista omaan luokkaansa <code>Palkkaus</code>: 
 
 ```java
 public class Palkkaus {
@@ -69,20 +69,9 @@ public class Palkkaus {
         return palkkaYht;
     }
     
-    public List<Integer> laskePalkat(){
-        List<Integer> palkat = new ArrayList<>();
-                
-        for (Tuntikirjaus kirjaus : maksamattomat) {
-            palkat.add(kirjaus.getPalkka());
-        }
-        
-        maksamattomat = new ArrayList<>();
-        
-        return palkat;
-    }   
 }
 ```
-Palkkaus tallettaa jokaisen tuntikirjauksen luokkan <code>Tuntikirjaus</code> olioksi. Olio tietää myös tuntikirjauksen hetkellä voimassa olleen tuntipalkan:
+Palkkaus tallentaa jokaisen tuntikirjauksen luokkan <code>Tuntikirjaus</code> olioksi. Olio tietää myös tuntikirjauksen hetkellä voimassa olleen tuntipalkan:
 
 ```java
 public class Tuntikirjaus {
@@ -151,17 +140,14 @@ public class Henkilo {
         palkkaus.lisaaTunnit(tunnit);
     }
 
-    public List<Integer> laskePalkat() {
-        return palkkaus.laskePalkat();
-    }
 }
 ```
 
-Jokaiseen henkilöön siis liittyy luokan <code>Palkkaus</code> olio, jolle henkilö delegoi tekemiensä työtuntien kirjanpitoon sekä palkanmaksuun liittyvät toimenpiteet.
+Jokaiseen henkilöön siis liittyy luokan <code>Palkkaus</code> olio, jolle henkilö _delegoi_ tekemiensä työtuntien kirjanpitoon sekä palkanmaksuun liittyvät toimenpiteet.
 
-Palkanlaskennassa on kaksi muutosta. Se ei enää peri maksupalvelurajapintaa, vaan _tuntee_ rajapinnan, jolle se delegoit tilisiirtojen tekemisen. Palkanlaskenta saa maksupalveluolion konstruktorin parametrina. Tämä mahdollistaa sen, että palkanlaskennalle annetaan testeissä "valemaksupalvelu", joka ei tee todellisia tilisiirtoja.
+Palkanlaskennassa on kaksi muutosta. Luokka ei enää peri maksupalvelurajapintaa, vaan _tuntee_ rajapinnan (eli noudattaa periaatetta _favour composition over inheritance_), jolle se delegoi tilisiirtojen tekemisen. Palkanlaskenta saa maksupalveluolion konstruktorin parametrina. Tämä mahdollistaa sen, että palkanlaskennalle annetaan testeissä "valemaksupalvelu", joka ei tee todellisia tilisiirtoja.
 
-Toisena muutoksena on CSV-muotoilun eriyttäminen omaan luokkaan <code>CsvBuilder</code>. Tulevia laajennuksia varten on määritelty luokka <code>OutputBuilder</code> jonka <code>CsvBuilder</code> toteuttaa. Tämän ansiosta Palkanlaskennalle on tulevaisuudessa todella helppo lisätä esim. JSON-tuki määrittelemällä uusi luokka <code>JsonBuilder</code>. Muotoilusta vastaavat luokat annetaan Palkanlaskennalle konstruktorin parametrina
+Toisena muutoksena on CSV-muotoilun eriyttäminen omaan luokkaan <code>CsvBuilder</code>. Tulevia laajennuksia varten on määritelty myös rajapinta <code>OutputBuilder</code> jonka <code>CsvBuilder</code> toteuttaa. Tämän ansiosta Palkanlaskennalle on tulevaisuudessa helppo lisätä esim. JSON-tuki määrittelemällä uusi luokka <code>JsonBuilder</code>. Muotoilusta vastaavat luokat annetaan Palkanlaskennalle konstruktorin parametrina
 <code>Map</code>-olioon talletettuna.
 
 ```java
@@ -171,7 +157,7 @@ public class Palkanlaskenta {
     private MaksupalveluRajapinta pankki;
     private Map<String, OutputBuilder> builders;
     
-    public Palkanlaskenta(MaksupalveluRajapinta pankki, Map<String, OutputBuilder> builders){
+    public Palkanlaskenta(MaksupalveluRajapinta pankki, Map<String, OutputBuilder> builders) {
         this.tyontekijat = new ArrayList<>(); 
         this.maksut = new ArrayList<>();
         
@@ -282,7 +268,7 @@ public interface OutputBuilder {
 }
 ```
 
-CS
+CSV-muotoilun toteuttama luokka on melko yksinkertainen:
 
 ```java
 public class CsvBuilder implements OutputBuilder {
@@ -296,4 +282,12 @@ public class CsvBuilder implements OutputBuilder {
 }
 ```
 
-Ohjelma on jo melko paljon parempi kuin alkuperäinen, muttei kuitenkaan täydellinen. Muutamien metodien nimentä kaipaisi vielä hiomista. Tehtävässä 6 mainittu _primitive obsession_ vaivaa edelleen ohjelmaa, ja ainakin palkan tallettamisessa olisi ehkä syytä siirtyä alkeistyypin _int_ käytöstä oman luokan <code>Raha</code> käyttöön. Tulostuksen muotoilusta vastaavat _OutputBuilderit_ kaipaisivat myös pienen muotoksen. Nykyinen versio ei nimittän ole kovin toimiva, jos ohjelman tulokset olisi saatava myös XML-muotoisena.
+Refaktoroitu palkanlaskentaolio luodaan seuraavasti:
+
+```java
+    Map<String, OutputBuilder> outputBuilders = new HashMap<>();
+    outputBuilders.put("csv", new CsvBuilder());
+    Palkanlaskenta p = new Palkanlaskenta(new MaksupalveluRajapinta(), outputBuilders);
+```
+
+Ohjelma on jo melko paljon parempi kuin alkuperäinen, muttei kuitenkaan täydellinen. Tehtävässä 6 mainittu _primitive obsession_ vaivaa edelleen ohjelmaa, ja ainakin palkan tallettamisessa olisi syytä siirtyä alkeistyypin _int_ käytöstä oman luokan <code>Raha</code> käyttöön. Tulostuksen muotoilusta vastaavat _OutputBuilderit_ kaipaisivat myös pienen muotoksen. Nykyinen versio ei nimittän ole kovin toimiva, jos ohjelman tulokset olisi saatava myös XML-muotoisena.
