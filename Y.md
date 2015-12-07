@@ -80,10 +80,7 @@ Blogit:
 ]
 ```
 
-  * piirrä esimerkki tietokannan sisällöstä tilanteesta, jossa on olemassa 2 henkilöä, joista toisella on 1 blogi ja toisella 2. Kahteen blogeista on tehty muutama kommentti.
-
-
-
+Luokat annotoidaan seuraavasti:
 
 ```java
 @Entity
