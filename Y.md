@@ -239,3 +239,9 @@ public class Seuranta {
 }
 
 ```
+
+Luokkakaavio ![](http://yuml.me/6d786986)
+
+Teknisesti ottaen Linnun ja Lajin välille olisi ehkä kuulunut salmiakki, sillä koodissa Lintu luo Lajin. Toisaalta on loogisempaa ajatella, että vaikka ohjelmassa olisi useita esim. lajia _Lokki_ edustavia olioita, ne kuitenkin kaikki kuvaisivat samaa lajia, ja olisivat käsitteellisesti ottaen "sama" olio. Tällöin Lajin ja Linnun välille olisi yhden suhde moneen -yhteys:
+
+![](http://yuml.me/158af0fe)  
