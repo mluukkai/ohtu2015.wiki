@@ -18,18 +18,21 @@ Henkilot:
        "maa": "suomi"
     },
     "blogit": [
+       ObjectId(54341),
+       ObjectId(54342)
     ]
   },
   {  
     "_id": ObjectId(123457)
     "nimi": "Angela",
-    "email": "mar@kel.de",
+    "email": "mer@kel.de",
     "osoite": {
        "katu": "mauergasse 7",
        "kaupunki": "berlin",
        "maa": "germany"
     },
     "blogit": [
+       ObjectId(54343)
     ]
   }
 ]
@@ -64,7 +67,7 @@ Blogit:
   },
   {
     "_id": ObjectId(54343)
-    "otsikko": "Heute in der Bundestage",
+    "otsikko": "Deutschland Heute",
     "teksti": "Am Zentralinstitut arbeiteten rund 650 Personen, davon etwa 350 Wissenschaftler.",
     "kirjoittaja": ObjectId(123457)
     "kommentit" : [
