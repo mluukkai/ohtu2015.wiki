@@ -1,3 +1,128 @@
+## 6
+
+Talletetaan <code>Blogi</code> ja <code>Henkilo</code> omiin kokoelmiin. Kommentit sisällytetään blogeihin ja osoitteet henkilöihin.
+
+Henkilot:
+
+```javascript
+[
+  {  
+    "_id": ObjectId(123456)
+    "nimi": "Arto",
+    "email": "ar@to.fi",
+    "osoite": {
+       "katu": "merituulentie 10",
+       "kaupunki": "espoo",
+       "maa": "suomi"
+    },
+    "blogit": [
+    ]
+  },
+  {  
+    "_id": ObjectId(123457)
+    "nimi": "Angela",
+    "email": "mar@kel.de",
+    "osoite": {
+       "katu": "mauergasse 7",
+       "kaupunki": "berlin",
+       "maa": "germany"
+    },
+    "blogit": [
+    ]
+  }
+]
+```
+
+Blogit:
+
+``` javascript
+[
+  {
+    "_id": ObjectId(54341)
+    "otsikko": "kurssin viimeinen viikko",
+    "teksti": "aiheena java 8, lambdat ja streamit",
+    "kirjoittaja": ObjectId(123456)
+    "kommentit" : [
+      {
+        "sisalto": "millon tentti",
+        "paivamaara": "08-12-15"  
+      },
+      {
+        "sisalto": "wtf",
+        "paivamaara": "09-12-15"  
+      } 
+    ]
+  },
+  {
+    "_id": ObjectId(54342)
+    "otsikko": "tikapen erilliskokeen tulokset",
+    "teksti": "nyt tiklissä",
+    "kirjoittaja": ObjectId(123456)
+    "kommentit" : []
+  },
+  {
+    "_id": ObjectId(54343)
+    "otsikko": "Heute in der Bundestage",
+    "teksti": "Am Zentralinstitut arbeiteten rund 650 Personen, davon etwa 350 Wissenschaftler.",
+    "kirjoittaja": ObjectId(123457)
+    "kommentit" : [
+      {
+        "sisalto": "ah so",
+        "paivamaara": "08-12-15"  
+      } 
+    ]
+  }
+]
+```
+
+  * piirrä esimerkki tietokannan sisällöstä tilanteesta, jossa on olemassa 2 henkilöä, joista toisella on 1 blogi ja toisella 2. Kahteen blogeista on tehty muutama kommentti.
+
+
+
+
+```java
+@Entity
+public class Blogi {
+   @Id 
+   ObjectId id;
+
+   String otsikko;
+   String teksti;
+   @Reference
+   Henkilo kirjoittaja;
+   @Embedded
+   List<Kommentti> kommentit;   
+}
+
+@Entity
+public class Henkilo {
+   @Id 
+   ObjectId id;
+
+   String nimi;
+   String email;
+   @Embedded
+   Osoite osoite;  
+   @Reference 
+   List<Blogi> blogi;   
+}
+
+public class Osoite {
+   String katu;
+   String kaupunki;
+   String maa;
+}
+
+public class Kommentti {
+   String sisalto;
+   Date paivamaara;   
+}
+```
+
+
+
+## 7
+
 Aloitetaan erottamalla <code>Laji</code> omaksi luokakseen:
 
 ```java
