@@ -104,7 +104,7 @@ public class Lintu {
 
 Eteläisin ja pohjoisin piste selvitetään ottamalla kopio kaikista linnun sijainteina olevista pisteistä, järjestämällä ne sopivaan järjestykseen ja ottamalla ensimmäinen järjestyksessä oleva piste.
 
-Järjestäminen on nyt tehty antamalla listan metodille <code>sort</code> Java 8:n _lambda-lausekkeena_ vertailija:
+Järjestäminen on tehty antamalla listan metodille <code>sort</code> [lambda-lausekkeena](http://www.cs.helsinki.fi/group/java/s15-materiaali/viikko14/#erilaisista_ohjelmointiparadigmoista_ja_deklaratiivisesta_ohjelmoinnista) määritelty vertailija:
 
 ```java
 pisteetJarjestyksessa.sort((p1, p2)-> p1.y()-p2.y());
@@ -127,7 +127,7 @@ ja kutsumalla
 Collections.sort(pisteetJarjestyksessa, new EtelaEnsin());
 ```
 
-Edellistä on mahdollista vielä siistiä hieman luomalla "geneerinen" sijaintien järjestäjä, jota <code>etelaisinPiste</code> ja <code>pohjoisinPiste</code> kutsuvat:
+Edellistä on mahdollista vielä siistiä hieman luomalla "geneerinen" sijaintien järjestäjä, jota <code>etelaisinPiste</code> ja <code>pohjoisinPiste</code> kutsuvat antaen parametriksi sopivan järjestäjän:
 
 ```java
 public class Lintu {
