@@ -20,7 +20,7 @@ public class Laji {
 }
 ```
 
-Myös yhden hetken sijainti on syytä kuvat oman luokkansa avulla:
+Myös yhden hetken sijainti on syytä kuvat oman luokan avulla:
 
 ```java
 public class Piste {
