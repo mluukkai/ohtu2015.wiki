@@ -1,6 +1,8 @@
 ## 6
 
-Talletetaan <code>Blogi</code> ja <code>Henkilo</code> omiin kokoelmiin. Kommentit sisällytetään blogeihin ja osoitteet henkilöihin.
+Talletetaan <code>Blogi</code> ja <code>Henkilo</code> omiin kokoelmiin. Kommentit sisällytetään blogeihin ja osoitteet henkilöihin. Henkilöt sisältävät viitteet kirjoittamiinsa blogeihin ja blogissa on viite kirjoittajana toimineeseen henkilöön.
+
+Sisältö voisi olla esimerkiksi seuraava:
 
 Henkilot:
 
